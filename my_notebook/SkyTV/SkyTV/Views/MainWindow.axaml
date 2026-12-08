@@ -1,0 +1,392 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vlc="clr-namespace:LibVLCSharp.Avalonia;assembly=LibVLCSharp.Avalonia"
+        xmlns:vm="using:SkyTV.ViewModels"
+        xmlns:models="using:SkyTV.Models"
+        x:Class="SkyTV.Views.MainWindow"
+        Title="SkyTV"
+        Width="1380" Height="840"
+        MinWidth="420" MinHeight="236"
+        Background="#0B0F17"
+        Foreground="#F1F5F9"
+        WindowStartupLocation="CenterScreen">
+
+  <Window.Resources>
+    <vm:AsyncLogoConverter x:Key="LogoConverter" />
+    <vm:StringNotEmptyConverter x:Key="NotEmptyConverter" />
+  </Window.Resources>
+
+  <Window.Styles>
+    <Style Selector="Button.nav">
+      <Setter Property="Background" Value="#161E2E" />
+      <Setter Property="Foreground" Value="#CBD5E1" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="Padding" Value="12,8" />
+      <Setter Property="BorderThickness" Value="0" />
+    </Style>
+    <Style Selector="Button.nav:pointerover">
+      <Setter Property="Background" Value="#24314A" />
+      <Setter Property="Foreground" Value="#FFFFFF" />
+    </Style>
+    <Style Selector="Button.accent">
+      <Setter Property="Background" Value="#0284C7" />
+      <Setter Property="Foreground" Value="#FFFFFF" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="Padding" Value="14,8" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+    </Style>
+    <Style Selector="Button.accent:pointerover">
+      <Setter Property="Background" Value="#0EA5E9" />
+    </Style>
+  </Window.Styles>
+
+  <Grid RowDefinitions="Auto,*,Auto">
+
+    <!-- TOP HEADER BAR (Hidden in Fullscreen and PiP) -->
+    <Border Grid.Row="0" Background="#111827" Padding="14,10" BorderBrush="#1E293B" BorderThickness="0,0,0,1"
+            IsVisible="{Binding !IsFullscreen}">
+      <Grid ColumnDefinitions="Auto,*,Auto" IsVisible="{Binding !IsPipMode}">
+        <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+          <Border Background="#0284C7" CornerRadius="6" Padding="8,4">
+            <TextBlock Text="SKYTV" FontWeight="Black" FontSize="15" Foreground="White" />
+          </Border>
+          <Button Classes="accent" Content="+ Playlist" Command="{Binding OpenPlaylistModalCommand}" />
+          <Button Classes="nav" Content="↻ Sync" Command="{Binding RefreshActivePlaylistCommand}" />
+          <Button Classes="nav" Content="📅 EPG" Command="{Binding RefreshEpgCommand}" />
+        </StackPanel>
+
+        <TextBox Grid.Column="1" Margin="20,0" Watermark="Search channels, movies, series..."
+                 Text="{Binding SearchQuery, Mode=TwoWay}"
+                 Background="#1E293B" Foreground="White" CornerRadius="8" />
+
+        <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8">
+          <Button Classes="nav" Content="⚙ Settings" Command="{Binding OpenSettingsModalCommand}" />
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <!-- MAIN CONTENT WORKSPACE -->
+    <Grid Grid.Row="1" ColumnDefinitions="210,340,*">
+
+      <!-- LEFT SIDEBAR: TABS & CATEGORIES (Hidden in Fullscreen & PiP) -->
+      <Border Grid.Column="0" Background="#0F172A" BorderBrush="#1E293B" BorderThickness="0,0,1,0"
+              IsVisible="{Binding !IsFullscreen}">
+        <Grid RowDefinitions="Auto,*" IsVisible="{Binding !IsPipMode}">
+          <StackPanel Grid.Row="0" Spacing="4" Margin="10">
+            <ListBox SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" Background="Transparent">
+              <ListBoxItem Content="📺  Live TV" />
+              <ListBoxItem Content="🎬  Movies (VOD)" />
+              <ListBoxItem Content="🎞  Series" />
+              <ListBoxItem Content="⭐  Favorites" />
+              <ListBoxItem Content="🕒  History" />
+            </ListBox>
+            <Separator Background="#1E293B" Margin="0,6" />
+          </StackPanel>
+
+          <!-- Virtualized Category List -->
+          <ListBox Grid.Row="1" ItemsSource="{Binding Categories}" SelectedItem="{Binding SelectedCategory, Mode=TwoWay}"
+                   Background="Transparent" Margin="6,0,6,8">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:Category">
+                <Grid ColumnDefinitions="*,Auto" Margin="4,2">
+                  <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                  <TextBlock Grid.Column="1" Text="{Binding ItemCount}" Foreground="#64748B" FontSize="11" Margin="6,0,0,0" />
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+      </Border>
+
+      <!-- MIDDLE PANEL: VIRTUALIZED CHANNEL / VOD / SERIES LISTS -->
+      <Border Grid.Column="1" Background="#111827" BorderBrush="#1E293B" BorderThickness="0,0,1,0"
+              IsVisible="{Binding !IsFullscreen}">
+        <Grid IsVisible="{Binding !IsPipMode}">
+
+          <!-- TAB 0: LIVE CHANNELS -->
+          <ListBox IsVisible="{Binding SelectedTabIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=0}"
+                   ItemsSource="{Binding DisplayedChannels}"
+                   SelectedItem="{Binding SelectedChannel, Mode=TwoWay}"
+                   Background="Transparent">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:Channel">
+                <Grid ColumnDefinitions="44,*" Margin="4,4">
+                  <Border Width="38" Height="38" CornerRadius="6" Background="#1E293B" ClipToBounds="True">
+                    <Image Source="{Binding LogoUrl, Converter={StaticResource LogoConverter}, ConverterParameter=76}"
+                           Stretch="Uniform" />
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" Spacing="2">
+                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding NowPlayingTitle}" FontSize="11" Foreground="#38BDF8"
+                               TextTrimming="CharacterEllipsis"
+                               IsVisible="{Binding NowPlayingTitle, Converter={StaticResource NotEmptyConverter}}" />
+                    <ProgressBar Minimum="0" Maximum="100" Value="{Binding NowPlayingProgress}" Height="3"
+                                 Foreground="#0EA5E9" Background="#1E293B"
+                                 IsVisible="{Binding NowPlayingTitle, Converter={StaticResource NotEmptyConverter}}" />
+                  </StackPanel>
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+
+          <!-- TAB 1: MOVIES (VOD) -->
+          <ListBox IsVisible="{Binding SelectedTabIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=1}"
+                   ItemsSource="{Binding DisplayedVodItems}"
+                   SelectedItem="{Binding SelectedVodItem, Mode=TwoWay}"
+                   Background="Transparent">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:VodItem">
+                <Grid ColumnDefinitions="50,*" Margin="4,4">
+                  <Border Width="44" Height="64" CornerRadius="6" Background="#1E293B" ClipToBounds="True">
+                    <Image Source="{Binding PosterUrl, Converter={StaticResource LogoConverter}, ConverterParameter=96}"
+                           Stretch="UniformToFill" />
+                  </Border>
+                  <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" Spacing="3">
+                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding CategoryName}" FontSize="11" Foreground="#94A3B8" />
+                  </StackPanel>
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+
+          <!-- TAB 2: SERIES + SEASON/EPISODE SELECTOR -->
+          <Grid RowDefinitions="*,Auto,220"
+                IsVisible="{Binding SelectedTabIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=2}">
+            <ListBox Grid.Row="0" ItemsSource="{Binding DisplayedSeries}"
+                     SelectedItem="{Binding SelectedSeries, Mode=TwoWay}" Background="Transparent">
+              <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="models:SeriesItem">
+                  <Grid ColumnDefinitions="50,*" Margin="4,4">
+                    <Border Width="44" Height="64" CornerRadius="6" Background="#1E293B" ClipToBounds="True">
+                      <Image Source="{Binding CoverUrl, Converter={StaticResource LogoConverter}, ConverterParameter=96}"
+                             Stretch="UniformToFill" />
+                    </Border>
+                    <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" Spacing="3">
+                      <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                      <TextBlock Text="{Binding Rating}" FontSize="11" Foreground="#FBBF24" />
+                    </StackPanel>
+                  </Grid>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+
+            <Border Grid.Row="1" Background="#0F172A" Padding="8,6" BorderBrush="#1E293B" BorderThickness="0,1">
+              <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="Season:" VerticalAlignment="Center" FontSize="12" Foreground="#94A3B8" />
+                <ComboBox ItemsSource="{Binding SeriesSeasons}" SelectedItem="{Binding SelectedSeason, Mode=TwoWay}" Width="110" />
+              </StackPanel>
+            </Border>
+
+            <ListBox Grid.Row="2" ItemsSource="{Binding SeasonEpisodes}"
+                     SelectedItem="{Binding SelectedEpisode, Mode=TwoWay}" Background="#0B0F17">
+              <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="models:Episode">
+                  <TextBlock Text="{Binding Title}" TextTrimming="CharacterEllipsis" Margin="4,2" />
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </Grid>
+
+          <!-- TAB 3: FAVORITES -->
+          <ListBox IsVisible="{Binding SelectedTabIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=3}"
+                   ItemsSource="{Binding FavoriteEntries}" Background="Transparent">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:FavoriteEntry">
+                <Grid ColumnDefinitions="*,Auto" Margin="4">
+                  <TextBlock Text="{Binding Title}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                  <Button Grid.Column="1" Classes="accent" Content="▶"
+                          Command="{Binding $parent[Window].DataContext.PlayFavoriteCommand}"
+                          CommandParameter="{Binding}" />
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+
+          <!-- TAB 4: WATCH HISTORY -->
+          <ListBox IsVisible="{Binding SelectedTabIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=4}"
+                   ItemsSource="{Binding HistoryEntries}" Background="Transparent">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:WatchHistoryEntry">
+                <Grid ColumnDefinitions="*,Auto" Margin="4">
+                  <TextBlock Text="{Binding Title}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                  <Button Grid.Column="1" Classes="nav" Content="▶"
+                          Command="{Binding $parent[Window].DataContext.PlayHistoryCommand}"
+                          CommandParameter="{Binding}" />
+                </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+      </Border>
+
+      <!-- RIGHT PANEL: VIDEO ENGINE + AIRSPACE-SAFE FLOATING OSD -->
+      <Grid Grid.Column="2" Grid.ColumnSpan="1" x:Name="VideoHostContainer" Background="Black">
+        <vlc:VideoView x:Name="MainVideoView" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+          <vlc:VideoView.Content>
+            <Grid x:Name="OsdRoot" Background="#01000000"
+                  PointerMoved="OnVideoPointerMoved"
+                  DoubleTapped="OnVideoDoubleTapped">
+
+              <Border HorizontalAlignment="Center" VerticalAlignment="Center"
+                      Background="#CC0F172A" CornerRadius="10" Padding="16,10"
+                      IsVisible="{Binding BufferingText, Converter={StaticResource NotEmptyConverter}}">
+                <TextBlock Text="{Binding BufferingText}" FontWeight="SemiBold" Foreground="#38BDF8" />
+              </Border>
+
+              <Grid RowDefinitions="Auto,*,Auto" IsVisible="{Binding IsOsdVisible}">
+
+                <!-- Top OSD Header -->
+                <Border Grid.Row="0" Padding="18,14">
+                  <Border.Background>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                      <GradientStop Color="#E6000000" Offset="0" />
+                      <GradientStop Color="#00000000" Offset="1" />
+                    </LinearGradientBrush>
+                  </Border.Background>
+                  <Grid ColumnDefinitions="*,Auto">
+                    <StackPanel Spacing="2">
+                      <TextBlock Text="{Binding CurrentTitle}" FontSize="18" FontWeight="Bold" Foreground="White" />
+                      <TextBlock Text="{Binding CurrentSubtitle}" FontSize="12" Foreground="#94A3B8" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                      <Button Classes="nav" Content="⭐ Fav" Command="{Binding ToggleFavoriteCurrentCommand}" />
+                      <Button Classes="nav" Content="● REC" Command="{Binding ToggleRecordingCommand}" />
+                      <Button Classes="nav" Content="⧉ PiP" Command="{Binding TogglePipCommand}" />
+                    </StackPanel>
+                  </Grid>
+                </Border>
+
+                <!-- Bottom OSD Controls & EPG Bar -->
+                <Border Grid.Row="2" Padding="18,14">
+                  <Border.Background>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                      <GradientStop Color="#00000000" Offset="0" />
+                      <GradientStop Color="#F0000000" Offset="1" />
+                    </LinearGradientBrush>
+                  </Border.Background>
+                  <StackPanel Spacing="10">
+
+                    <StackPanel Spacing="4" IsVisible="{Binding CurrentEpgTitle, Converter={StaticResource NotEmptyConverter}}">
+                      <Grid ColumnDefinitions="*,Auto">
+                        <TextBlock Text="{Binding CurrentEpgTitle}" FontWeight="SemiBold" Foreground="#38BDF8" />
+                        <TextBlock Grid.Column="1" Text="{Binding CurrentEpgTimeRange}" FontSize="12" Foreground="#CBD5E1" />
+                      </Grid>
+                      <ProgressBar Minimum="0" Maximum="100" Value="{Binding CurrentEpgProgress}" Height="4"
+                                   Foreground="#0EA5E9" Background="#334155" />
+                    </StackPanel>
+
+                    <Grid ColumnDefinitions="Auto,Auto,Auto,*,Auto,Auto,Auto,Auto">
+                      <Button Grid.Column="0" Classes="accent" Content="⏯" Command="{Binding PlayPauseCommand}" Margin="0,0,6,0" />
+                      <Button Grid.Column="1" Classes="nav" Content="⏹" Command="{Binding StopPlaybackCommand}" Margin="0,0,6,0" />
+                      <Button Grid.Column="2" Classes="nav" Content="🔇" Command="{Binding ToggleMuteCommand}" Margin="0,0,8,0" />
+
+                      <Slider Grid.Column="3" Minimum="0" Maximum="100" Value="{Binding Volume, Mode=TwoWay}"
+                              Width="110" HorizontalAlignment="Left" VerticalAlignment="Center" />
+
+                      <ComboBox Grid.Column="4" ItemsSource="{Binding AudioTracks}"
+                                SelectedItem="{Binding SelectedAudioTrack, Mode=TwoWay}"
+                                PlaceholderText="Audio" Width="120" Margin="0,0,6,0" />
+
+                      <ComboBox Grid.Column="5" ItemsSource="{Binding SubtitleTracks}"
+                                SelectedItem="{Binding SelectedSubtitleTrack, Mode=TwoWay}"
+                                PlaceholderText="Subtitles" Width="120" Margin="0,0,6,0" />
+
+                      <Button Grid.Column="6" Classes="nav" Content="{Binding AspectRatioLabel}"
+                              Command="{Binding CycleAspectRatioCommand}" Margin="0,0,6,0" />
+
+                      <Button Grid.Column="7" Classes="accent" Content="⛶"
+                              Command="{Binding ToggleFullscreenCommand}" />
+                    </Grid>
+                  </StackPanel>
+                </Border>
+              </Grid>
+            </Grid>
+          </vlc:VideoView.Content>
+        </vlc:VideoView>
+      </Grid>
+    </Grid>
+
+    <!-- STATUS FOOTER -->
+    <Border Grid.Row="2" Background="#0F172A" Padding="12,5" BorderBrush="#1E293B" BorderThickness="0,1,0,0"
+            IsVisible="{Binding !IsFullscreen}">
+      <Grid ColumnDefinitions="*,Auto" IsVisible="{Binding !IsPipMode}">
+        <TextBlock Text="{Binding StatusBannerText}" FontSize="12" Foreground="#94A3B8" />
+        <TextBlock Grid.Column="1" Text="● RECORDING LIVE" FontSize="12" FontWeight="Bold" Foreground="#EF4444"
+                   IsVisible="{Binding IsRecording}" />
+      </Grid>
+    </Border>
+
+    <!-- MODAL 1: PLAYLIST IMPORT -->
+    <Border Grid.RowSpan="3" Background="#CC020617" IsVisible="{Binding IsPlaylistModalOpen}">
+      <Border Width="480" Background="#111827" CornerRadius="12" Padding="24"
+              HorizontalAlignment="Center" VerticalAlignment="Center" BorderBrush="#334155" BorderThickness="1">
+        <StackPanel Spacing="12">
+          <TextBlock Text="Add IPTV Source to SkyTV" FontSize="18" FontWeight="Bold" />
+          <TextBox Watermark="Playlist Name" Text="{Binding PlaylistNameInput, Mode=TwoWay}" />
+
+          <ComboBox SelectedIndex="{Binding PlaylistTypeIndex, Mode=TwoWay}" HorizontalAlignment="Stretch">
+            <ComboBoxItem Content="M3U / M3U8 URL or Local File" />
+            <ComboBoxItem Content="Xtream Codes API Login" />
+          </ComboBox>
+
+          <StackPanel Spacing="8" IsVisible="{Binding PlaylistTypeIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=0}">
+            <TextBox Watermark="http://example.com/playlist.m3u or C:\channels.m3u"
+                     Text="{Binding M3uUrlInput, Mode=TwoWay}" />
+          </StackPanel>
+
+          <StackPanel Spacing="8" IsVisible="{Binding PlaylistTypeIndex, Converter={x:Static ObjectConverters.Equal}, ConverterParameter=1}">
+            <TextBox Watermark="Server Host (e.g. http://iptv.provider.com:8080)" Text="{Binding XtreamHostInput, Mode=TwoWay}" />
+            <TextBox Watermark="Username" Text="{Binding XtreamUserInput, Mode=TwoWay}" />
+            <TextBox Watermark="Password" PasswordChar="•" Text="{Binding XtreamPassInput, Mode=TwoWay}" />
+          </StackPanel>
+
+          <TextBox Watermark="Optional XMLTV EPG URL (.xml or .xml.gz)" Text="{Binding EpgUrlInput, Mode=TwoWay}" />
+          <TextBlock Text="{Binding ImportStatusText}" Foreground="#38BDF8" FontSize="12" TextWrapping="Wrap" />
+
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Classes="nav" Content="Cancel" Command="{Binding ClosePlaylistModalCommand}" />
+            <Button Classes="accent" Content="Import &amp; Save" Command="{Binding ImportPlaylistCommand}" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+    </Border>
+
+    <!-- MODAL 2: SETTINGS -->
+    <Border Grid.RowSpan="3" Background="#CC020617" IsVisible="{Binding IsSettingsModalOpen}">
+      <Border Width="440" Background="#111827" CornerRadius="12" Padding="24"
+              HorizontalAlignment="Center" VerticalAlignment="Center" BorderBrush="#334155" BorderThickness="1">
+        <StackPanel Spacing="12">
+          <TextBlock Text="SkyTV Settings" FontSize="18" FontWeight="Bold" />
+          <CheckBox Content="Enable 18+ Parental Control PIN" IsChecked="{Binding ParentalEnabled, Mode=TwoWay}" />
+          <TextBox Watermark="4-Digit PIN" MaxLength="4" Text="{Binding PinInput, Mode=TwoWay}" />
+          <TextBox Watermark="Buffer / Network Caching (ms)" Text="{Binding NetworkCachingMs, Mode=TwoWay}" />
+          <TextBox Watermark="Custom HTTP User-Agent" Text="{Binding UserAgentInput, Mode=TwoWay}" />
+          <TextBox Watermark="Recording Folder Path" Text="{Binding RecordingFolderInput, Mode=TwoWay}" />
+
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Classes="nav" Content="Cancel" Command="{Binding CloseSettingsModalCommand}" />
+            <Button Classes="accent" Content="Save Settings" Command="{Binding SaveSettingsCommand}" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+    </Border>
+
+    <!-- MODAL 3: PARENTAL PIN GATE -->
+    <Border Grid.RowSpan="3" Background="#CC020617" IsVisible="{Binding IsPinPromptOpen}">
+      <Border Width="340" Background="#111827" CornerRadius="12" Padding="24"
+              HorizontalAlignment="Center" VerticalAlignment="Center" BorderBrush="#334155" BorderThickness="1">
+        <StackPanel Spacing="12">
+          <TextBlock Text="Parental Control (18+)" FontSize="17" FontWeight="Bold" />
+          <TextBox Watermark="Enter 4-digit PIN" PasswordChar="•" MaxLength="4"
+                   Text="{Binding PinVerifyInput, Mode=TwoWay}" />
+          <TextBlock Text="{Binding PinErrorText}" Foreground="#EF4444" FontSize="12" />
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Classes="nav" Content="Cancel" Command="{Binding CancelPinCommand}" />
+            <Button Classes="accent" Content="Unlock" Command="{Binding VerifyPinCommand}" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+    </Border>
+  </Grid>
+</Window>

@@ -1,0 +1,498 @@
+,index,Unnamed: 0,Name&Surname,Position,Age,Price,Country,Club,Matches,Goals,Own Goals,Assists,Yellow Cards,Second Yellow Cards,Red Cards,Number Of Substitute In,Number Of Substitute Out
+0,0,0.0,Kylian Mbappé,Centre-Forward,22,144.0,France,Paris Saint-Germain,16.0,7.0,0.0,11.0,3.0,0.0,0.0,0.0,8.0
+1,1,1.0,Erling Haaland,Centre-Forward,21,135.0,Norway,Borussia Dortmund,10.0,13.0,0.0,4.0,1.0,0.0,0.0,0.0,1.0
+2,2,2.0,Harry Kane,Centre-Forward,28,108.0,England,Tottenham Hotspur,16.0,7.0,0.0,2.0,2.0,0.0,0.0,2.0,2.0
+3,3,3.0,Jack Grealish,Left Winger,26,90.0,England,Manchester City,15.0,2.0,0.0,3.0,1.0,0.0,0.0,2.0,8.0
+4,4,4.0,Mohamed Salah,Right Winger,29,90.0,Egypt,Liverpool FC,15.0,15.0,0.0,6.0,1.0,0.0,0.0,0.0,3.0
+5,8,8.0,Jadon Sancho,Left Winger,21,81.0,England,Manchester United,13.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,5.0
+6,9,9.0,Frenkie de Jong,Central Midfield,24,81.0,Netherlands,FC Barcelona,13.0,0.0,0.0,2.0,2.0,1.0,0.0,0.0,2.0
+7,10,10.0,Bruno Fernandes,Attacking Midfield,27,81.0,Portugal,Manchester United,18.0,5.0,0.0,8.0,3.0,0.0,0.0,3.0,5.0
+8,11,11.0,Joshua Kimmich,Defensive Midfield,26,81.0,Germany,Bayern Munich,18.0,3.0,0.0,4.0,1.0,0.0,0.0,0.0,3.0
+9,12,12.0,Raheem Sterling,Left Winger,26,81.0,England,Manchester City,15.0,2.0,0.0,2.0,0.0,0.0,0.0,9.0,2.0
+10,13,13.0,Marcus Rashford,Left Winger,24,76.5,England,Manchester United,6.0,3.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0
+11,14,14.0,Sadio Mané,Left Winger,29,76.5,Senegal,Liverpool FC,15.0,8.0,0.0,0.0,1.0,0.0,0.0,2.0,3.0
+12,15,15.0,Heung-min Son,Left Winger,29,76.5,"Korea, South",Tottenham Hotspur,15.0,5.0,0.0,2.0,1.0,0.0,0.0,4.0,4.0
+13,16,16.0,Pedri,Central Midfield,18,72.0,Spain,FC Barcelona,5.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0
+14,17,17.0,Phil Foden,Central Midfield,21,72.0,England,Manchester City,13.0,5.0,0.0,4.0,0.0,0.0,0.0,4.0,3.0
+15,18,18.0,Lautaro Martínez,Centre-Forward,24,72.0,Argentina,Inter Milan,15.0,5.0,0.0,1.0,3.0,0.0,0.0,2.0,12.0
+16,19,19.0,Marcos Llorente,Central Midfield,26,72.0,Spain,Atlético de Madrid,11.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0
+17,20,20.0,Lionel Messi,Right Winger,34,72.0,Argentina,Paris Saint-Germain,8.0,3.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0
+18,21,21.0,Mason Mount,Attacking Midfield,22,67.5,England,Chelsea FC,13.0,3.0,0.0,2.0,0.0,0.0,0.0,6.0,3.0
+19,22,22.0,Trent Alexander-Arnold,Right-Back,23,67.5,England,Liverpool FC,12.0,1.0,0.0,7.0,1.0,0.0,0.0,0.0,3.0
+20,23,23.0,Rúben Dias,Centre-Back,24,67.5,Portugal,Manchester City,16.0,0.0,0.0,2.0,3.0,0.0,0.0,2.0,0.0
+21,24,24.0,Marquinhos,Centre-Back,27,67.5,Brazil,Paris Saint-Germain,13.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
+22,25,25.0,Jude Bellingham,Central Midfield,18,63.0,England,Borussia Dortmund,18.0,3.0,0.0,7.0,4.0,0.0,0.0,0.0,6.0
+23,26,26.0,João Félix,Second Striker,22,63.0,Portugal,Atlético de Madrid,11.0,1.0,0.0,2.0,3.0,1.0,0.0,5.0,4.0
+24,27,27.0,Alphonso Davies,Left-Back,21,63.0,Canada,Bayern Munich,15.0,0.0,0.0,5.0,1.0,0.0,0.0,0.0,6.0
+25,28,28.0,Achraf Hakimi,Right-Back,23,63.0,Morocco,Paris Saint-Germain,17.0,3.0,0.0,2.0,2.0,0.0,1.0,2.0,1.0
+26,29,29.0,Declan Rice,Defensive Midfield,22,63.0,England,West Ham United,15.0,3.0,0.0,3.0,4.0,0.0,0.0,0.0,2.0
+27,30,30.0,Rodri,Defensive Midfield,25,63.0,Spain,Manchester City,14.0,1.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0
+28,31,31.0,Mikel Oyarzabal,Left Winger,24,63.0,Spain,Real Sociedad,11.0,6.0,0.0,1.0,1.0,0.0,0.0,1.0,6.0
+29,32,32.0,Federico Chiesa,Right Winger,24,63.0,Italy,Juventus FC,13.0,3.0,0.0,2.0,0.0,0.0,0.0,3.0,6.0
+30,33,33.0,Matthijs de Ligt,Centre-Back,22,63.0,Netherlands,Juventus FC,12.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+31,34,34.0,Kai Havertz,Attacking Midfield,22,63.0,Germany,Chelsea FC,16.0,4.0,0.0,2.0,0.0,0.0,0.0,5.0,5.0
+32,35,35.0,Sergej Milinković-Savić,Central Midfield,26,63.0,Serbia,SS Lazio,17.0,4.0,0.0,4.0,3.0,0.0,0.0,5.0,7.0
+33,36,36.0,Bernardo Silva,Attacking Midfield,27,63.0,Portugal,Manchester City,16.0,3.0,0.0,1.0,3.0,0.0,0.0,2.0,6.0
+34,37,37.0,Raphaël Varane,Centre-Back,28,63.0,France,Manchester United,9.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0
+35,38,38.0,Serge Gnabry,Right Winger,26,63.0,Germany,Bayern Munich,18.0,8.0,0.0,4.0,0.0,0.0,0.0,6.0,10.0
+36,39,39.0,Leon Goretzka,Central Midfield,26,63.0,Germany,Bayern Munich,14.0,2.0,0.0,2.0,0.0,0.0,0.0,0.0,7.0
+37,40,40.0,Jan Oblak,Goalkeeper,28,63.0,Slovenia,Atlético de Madrid,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+38,41,41.0,Casemiro,Defensive Midfield,29,63.0,Brazil,Real Madrid,15.0,0.0,0.0,1.0,4.0,0.0,0.0,1.0,2.0
+39,42,42.0,Florian Wirtz,Attacking Midfield,18,58.5,Germany,Bayer 04 Leverkusen,14.0,7.0,0.0,7.0,2.0,0.0,0.0,4.0,8.0
+40,43,43.0,Bukayo Saka,Left Midfield,20,58.5,England,Arsenal FC,13.0,2.0,0.0,2.0,1.0,0.0,0.0,2.0,7.0
+41,44,44.0,Federico Valverde,Central Midfield,23,58.5,Uruguay,Real Madrid,12.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,4.0
+42,45,45.0,Gianluigi Donnarumma,Goalkeeper,22,58.5,Italy,Paris Saint-Germain,7.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+43,46,46.0,Nicolò Barella,Central Midfield,24,58.5,Italy,Inter Milan,16.0,1.0,0.0,6.0,3.0,0.0,0.0,0.0,8.0
+44,47,47.0,Andrew Robertson,Left-Back,27,58.5,Scotland,Liverpool FC,12.0,0.0,0.0,2.0,2.0,0.0,0.0,1.0,2.0
+45,48,48.0,Ansu Fati,Left Winger,19,54.0,Spain,FC Barcelona,8.0,4.0,0.0,1.0,0.0,0.0,0.0,4.0,4.0
+46,49,49.0,Jules Koundé,Centre-Back,23,54.0,France,Sevilla FC,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+47,50,50.0,Victor Osimhen,Centre-Forward,22,54.0,Nigeria,SSC Napoli,13.0,9.0,0.0,2.0,2.0,0.0,1.0,2.0,6.0
+48,51,51.0,Gabriel Jesus,Centre-Forward,24,54.0,Brazil,Manchester City,14.0,4.0,0.0,5.0,0.0,0.0,0.0,5.0,4.0
+49,52,52.0,Dayot Upamecano,Centre-Back,23,54.0,France,Bayern Munich,16.0,0.0,0.0,4.0,5.0,0.0,0.0,1.0,2.0
+50,53,53.0,Alessandro Bastoni,Centre-Back,22,54.0,Italy,Inter Milan,15.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0,6.0
+51,54,54.0,Wilfred Ndidi,Defensive Midfield,24,54.0,Nigeria,Leicester City,11.0,0.0,0.0,0.0,2.0,1.0,0.0,1.0,0.0
+52,55,55.0,José María Giménez,Centre-Back,26,54.0,Uruguay,Atlético de Madrid,13.0,0.0,0.0,0.0,4.0,0.0,0.0,1.0,1.0
+53,56,56.0,Fabinho,Defensive Midfield,28,54.0,Brazil,Liverpool FC,11.0,1.0,0.0,1.0,2.0,0.0,0.0,2.0,2.0
+54,57,57.0,Milan Skriniar,Centre-Back,26,54.0,Slovakia,Inter Milan,15.0,3.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+55,58,58.0,Leroy Sané,Left Winger,25,54.0,Germany,Bayern Munich,18.0,8.0,0.0,10.0,2.0,0.0,0.0,3.0,11.0
+56,59,59.0,Paul Pogba,Central Midfield,28,54.0,France,Manchester United,13.0,0.0,0.0,7.0,4.0,0.0,1.0,3.0,4.0
+57,60,60.0,Thibaut Courtois,Goalkeeper,29,54.0,Belgium,Real Madrid,16.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+58,61,61.0,Alisson,Goalkeeper,29,54.0,Brazil,Liverpool FC,14.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+59,62,62.0,Koke,Central Midfield,29,54.0,Spain,Atlético de Madrid,13.0,0.0,0.0,1.0,3.0,0.0,0.0,0.0,4.0
+60,63,63.0,Robert Lewandowski,Centre-Forward,33,54.0,Poland,Bayern Munich,17.0,23.0,0.0,2.0,0.0,0.0,0.0,0.0,5.0
+61,64,64.0,Eduardo Camavinga,Central Midfield,19,49.5,France,Real Madrid,20.0,2.0,0.0,1.0,5.0,0.0,0.0,11.0,5.0
+62,65,65.0,Richarlison,Centre-Forward,24,49.5,Brazil,Everton FC,7.0,2.0,0.0,1.0,4.0,0.0,0.0,1.0,2.0
+63,66,66.0,Franck Kessié,Central Midfield,24,49.5,Cote d'Ivoire,AC Milan,12.0,2.0,0.0,0.0,1.0,1.0,0.0,2.0,3.0
+64,67,67.0,Youri Tielemans,Central Midfield,24,49.5,Belgium,Leicester City,17.0,3.0,0.0,3.0,2.0,0.0,0.0,1.0,3.0
+65,68,68.0,Kingsley Coman,Right Winger,25,49.5,France,Bayern Munich,11.0,2.0,0.0,1.0,0.0,0.0,0.0,6.0,5.0
+66,69,69.0,N'Golo Kanté,Defensive Midfield,30,49.5,France,Chelsea FC,10.0,1.0,0.0,0.0,1.0,0.0,0.0,2.0,7.0
+67,70,70.0,João Cancelo,Right-Back,27,49.5,Portugal,Manchester City,17.0,2.0,0.0,5.0,4.0,0.0,0.0,1.0,1.0
+68,71,71.0,Timo Werner,Centre-Forward,25,49.5,Germany,Chelsea FC,10.0,2.0,0.0,1.0,1.0,0.0,0.0,3.0,2.0
+69,72,72.0,Virgil van Dijk,Centre-Back,30,49.5,Netherlands,Liverpool FC,14.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+70,73,73.0,Marco Verratti,Central Midfield,29,49.5,Italy,Paris Saint-Germain,7.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,5.0
+71,74,74.0,Marc-André ter Stegen,Goalkeeper,29,49.5,Germany,FC Barcelona,14.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+72,75,75.0,David Alaba,Centre-Back,29,49.5,Austria,Real Madrid,15.0,1.0,0.0,3.0,1.0,0.0,0.0,0.0,0.0
+73,76,76.0,Jamal Musiala,Attacking Midfield,18,45.0,Germany,Bayern Munich,16.0,4.0,0.0,4.0,0.0,0.0,0.0,12.0,4.0
+74,77,77.0,Mason Greenwood,Right Winger,20,45.0,England,Manchester United,14.0,4.0,0.0,1.0,2.0,0.0,0.0,2.0,8.0
+75,78,78.0,Pau Torres,Centre-Back,24,45.0,Spain,Villarreal CF,15.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+76,79,79.0,Ferran Torres,Right Winger,21,45.0,Spain,Manchester City,7.0,3.0,0.0,1.0,0.0,0.0,0.0,0.0,5.0
+77,80,80.0,Vinícius Júnior,Left Winger,21,45.0,Brazil,Real Madrid,16.0,9.0,0.0,7.0,3.0,0.0,0.0,2.0,6.0
+78,81,81.0,Dušan Vlahovic,Centre-Forward,21,45.0,Serbia,ACF Fiorentina,15.0,12.0,0.0,3.0,2.0,0.0,0.0,1.0,1.0
+79,82,82.0,Theo Hernández,Left-Back,24,45.0,France,AC Milan,12.0,1.0,0.0,3.0,2.0,1.0,0.0,2.0,1.0
+80,83,83.0,Christian Pulisic,Right Winger,23,45.0,United States,Chelsea FC,4.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+81,84,84.0,James Maddison,Attacking Midfield,24,45.0,England,Leicester City,16.0,1.0,0.0,1.0,1.0,0.0,0.0,6.0,9.0
+82,85,85.0,Dani Olmo,Attacking Midfield,23,45.0,Spain,RB Leipzig,7.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,4.0
+83,86,86.0,Ferland Mendy,Left-Back,26,45.0,France,Real Madrid,6.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0
+84,87,87.0,Ousmane Dembélé,Right Winger,24,45.0,France,FC Barcelona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+85,88,88.0,Ederson,Goalkeeper,28,45.0,Brazil,Manchester City,14.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+86,89,89.0,Paulo Dybala,Second Striker,28,45.0,Argentina,Juventus FC,11.0,6.0,0.0,4.0,1.0,0.0,0.0,1.0,5.0
+87,90,90.0,Piotr Zielinski,Attacking Midfield,27,45.0,Poland,SSC Napoli,14.0,3.0,0.0,2.0,0.0,0.0,0.0,3.0,11.0
+88,91,91.0,Harry Maguire,Centre-Back,28,45.0,England,Manchester United,13.0,1.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0
+89,92,92.0,Antoine Griezmann,Second Striker,30,45.0,France,Atlético de Madrid,15.0,5.0,0.0,1.0,1.0,0.0,1.0,3.0,6.0
+90,93,93.0,Stefan de Vrij,Centre-Back,29,45.0,Netherlands,Inter Milan,15.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,3.0
+91,94,94.0,Lorenzo Insigne,Left Winger,30,43.2,Italy,SSC Napoli,14.0,5.0,0.0,4.0,0.0,0.0,0.0,0.0,13.0
+92,95,95.0,Kalidou Koulibaly,Centre-Back,30,43.2,Senegal,SSC Napoli,15.0,2.0,0.0,1.0,2.0,0.0,1.0,0.0,0.0
+93,96,96.0,Christopher Nkunku,Attacking Midfield,24,42.3,France,RB Leipzig,17.0,11.0,0.0,7.0,0.0,0.0,0.0,1.0,7.0
+94,97,97.0,Reece James,Right-Back,21,40.5,England,Chelsea FC,12.0,4.0,0.0,4.0,2.0,0.0,1.0,3.0,1.0
+95,98,98.0,Tanguy Ndombélé,Central Midfield,24,40.5,France,Tottenham Hotspur,11.0,2.0,0.0,0.0,2.0,0.0,0.0,4.0,5.0
+96,99,99.0,Fabián Ruiz,Central Midfield,25,40.5,Spain,SSC Napoli,15.0,3.0,0.0,3.0,2.0,0.0,0.0,1.0,4.0
+97,100,100.0,Diogo Jota,Left Winger,24,40.5,Portugal,Liverpool FC,15.0,5.0,0.0,3.0,2.0,0.0,0.0,4.0,8.0
+98,101,101.0,Diego Carlos,Centre-Back,28,40.5,Brazil,Sevilla FC,16.0,3.0,0.0,0.0,3.0,1.0,0.0,0.0,1.0
+99,102,102.0,Caglar Söyüncü,Centre-Back,25,40.5,Turkey,Leicester City,18.0,1.0,0.0,0.0,3.0,0.0,0.0,1.0,1.0
+100,103,103.0,Hirving Lozano,Right Winger,26,40.5,Mexico,SSC Napoli,17.0,3.0,0.0,3.0,1.0,0.0,0.0,8.0,9.0
+101,104,104.0,Dominic Calvert-Lewin,Centre-Forward,24,40.5,England,Everton FC,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0
+102,105,105.0,Lorenzo Pellegrini,Central Midfield,25,40.5,Italy,AS Roma,16.0,8.0,0.0,3.0,2.0,0.0,0.0,1.0,4.0
+103,106,106.0,Lucas Hernández,Centre-Back,25,40.5,France,Bayern Munich,12.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,4.0
+104,107,107.0,Aymeric Laporte,Centre-Back,27,40.5,Spain,Manchester City,11.0,1.0,0.0,0.0,4.0,0.0,1.0,0.0,2.0
+105,108,108.0,Memphis Depay,Centre-Forward,27,40.5,Netherlands,FC Barcelona,16.0,6.0,0.0,2.0,1.0,0.0,0.0,0.0,2.0
+106,109,109.0,Wilfried Zaha,Left Winger,29,40.5,Cote d'Ivoire,Crystal Palace,11.0,4.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0
+107,110,110.0,Álvaro Morata,Centre-Forward,29,40.5,Spain,Juventus FC,14.0,4.0,0.0,1.0,2.0,0.0,0.0,3.0,8.0
+108,111,111.0,Jorginho,Defensive Midfield,29,40.5,Italy,Chelsea FC,15.0,3.0,0.0,1.0,0.0,0.0,0.0,3.0,4.0
+109,112,112.0,Mateo Kovacic,Central Midfield,27,40.5,Croatia,Chelsea FC,13.0,1.0,0.0,5.0,1.0,0.0,0.0,1.0,3.0
+110,113,113.0,Cristiano Ronaldo,Centre-Forward,36,40.5,Portugal,Manchester United,14.0,10.0,0.0,1.0,4.0,0.0,0.0,2.0,3.0
+111,114,114.0,Giovanni Reyna,Attacking Midfield,19,37.8,United States,Borussia Dortmund,5.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,5.0
+112,115,115.0,Moussa Diaby,Left Winger,22,37.8,France,Bayer 04 Leverkusen,16.0,6.0,0.0,4.0,7.0,0.0,0.0,0.0,8.0
+113,116,116.0,Tomas Soucek,Defensive Midfield,26,37.8,Czech Republic,West Ham United,18.0,2.0,1.0,1.0,2.0,0.0,0.0,2.0,2.0
+114,117,117.0,Rúben Neves,Defensive Midfield,24,37.8,Portugal,Wolverhampton Wanderers,13.0,1.0,0.0,0.0,4.0,0.0,0.0,2.0,1.0
+115,118,118.0,Luke Shaw,Left-Back,26,37.8,England,Manchester United,14.0,0.0,0.0,2.0,5.0,0.0,0.0,0.0,2.0
+116,119,119.0,Riyad Mahrez,Right Winger,30,37.8,Algeria,Manchester City,15.0,8.0,0.0,2.0,0.0,0.0,0.0,6.0,3.0
+117,120,120.0,Nuno Mendes,Left-Back,19,36.0,Portugal,Paris Saint-Germain,16.0,0.0,1.0,1.0,4.0,0.0,0.0,5.0,4.0
+118,121,121.0,Edmond Tapsoba,Centre-Back,22,36.0,Burkina Faso,Bayer 04 Leverkusen,7.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,0.0
+119,122,122.0,Aaron Wan-Bissaka,Right-Back,23,36.0,England,Manchester United,14.0,0.0,0.0,0.0,2.0,0.0,1.0,0.0,0.0
+120,123,123.0,Wesley Fofana,Centre-Back,20,36.0,France,Leicester City,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+121,124,124.0,Youssef En-Nesyri,Centre-Forward,24,36.0,Morocco,Sevilla FC,9.0,3.0,0.0,2.0,1.0,1.0,0.0,3.0,4.0
+122,125,125.0,Éder Militão,Centre-Back,23,36.0,Brazil,Real Madrid,16.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+123,126,126.0,Nicolò Zaniolo,Right Winger,22,36.0,Italy,AS Roma,15.0,1.0,0.0,2.0,3.0,1.0,0.0,2.0,10.0
+124,127,127.0,Carlos Soler,Central Midfield,24,36.0,Spain,Valencia CF,10.0,5.0,0.0,2.0,2.0,0.0,0.0,3.0,5.0
+125,128,128.0,Kalvin Phillips,Defensive Midfield,25,36.0,England,Leeds United,11.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0
+126,129,129.0,Alexander Isak,Centre-Forward,22,36.0,Sweden,Real Sociedad,13.0,5.0,0.0,1.0,2.0,0.0,0.0,2.0,11.0
+127,130,130.0,Mikel Merino,Central Midfield,25,36.0,Spain,Real Sociedad,18.0,3.0,0.0,2.0,4.0,0.0,0.0,0.0,3.0
+128,131,131.0,Ben White,Centre-Back,24,36.0,England,Arsenal FC,10.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+129,132,132.0,Martin Ødegaard,Attacking Midfield,22,36.0,Norway,Arsenal FC,10.0,1.0,0.0,1.0,1.0,0.0,0.0,3.0,4.0
+130,133,133.0,Fikayo Tomori,Centre-Back,23,36.0,England,AC Milan,16.0,0.0,1.0,0.0,4.0,0.0,0.0,1.0,1.0
+131,134,134.0,Presnel Kimpembe,Centre-Back,26,36.0,France,Paris Saint-Germain,17.0,0.0,0.0,0.0,3.0,0.0,0.0,1.0,2.0
+132,135,135.0,Ángel Correa,Second Striker,26,36.0,Argentina,Atlético de Madrid,16.0,3.0,0.0,3.0,2.0,0.0,0.0,6.0,7.0
+133,136,136.0,Rodrigo de Paul,Central Midfield,27,36.0,Argentina,Atlético de Madrid,15.0,0.0,0.0,2.0,2.0,0.0,0.0,6.0,6.0
+134,137,137.0,Thomas Partey,Defensive Midfield,28,36.0,Ghana,Arsenal FC,8.0,1.0,0.0,0.0,2.0,0.0,0.0,1.0,3.0
+135,138,138.0,Thomas Lemar,Attacking Midfield,26,36.0,France,Atlético de Madrid,9.0,2.0,0.0,2.0,2.0,0.0,0.0,2.0,6.0
+136,139,139.0,André Silva,Centre-Forward,26,36.0,Portugal,RB Leipzig,19.0,5.0,0.0,5.0,0.0,0.0,0.0,6.0,10.0
+137,140,140.0,Gerard Moreno,Centre-Forward,29,36.0,Spain,Villarreal CF,8.0,3.0,0.0,1.0,3.0,0.0,0.0,0.0,1.0
+138,141,141.0,Raphaël Guerreiro,Left-Back,27,36.0,Portugal,Borussia Dortmund,9.0,3.0,0.0,0.0,1.0,0.0,0.0,2.0,3.0
+139,142,142.0,Pierre-Emile Höjbjerg,Central Midfield,26,36.0,Denmark,Tottenham Hotspur,17.0,2.0,0.0,1.0,0.0,0.0,0.0,4.0,2.0
+140,143,143.0,Marcelo Brozovic,Defensive Midfield,29,36.0,Croatia,Inter Milan,16.0,1.0,0.0,2.0,3.0,0.0,0.0,0.0,6.0
+141,144,144.0,Saúl Ñíguez,Central Midfield,26,36.0,Spain,Chelsea FC,8.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0,2.0
+142,145,145.0,Yannick Carrasco,Left Winger,28,36.0,Belgium,Atlético de Madrid,16.0,2.0,0.0,2.0,3.0,0.0,0.0,2.0,7.0
+143,146,146.0,Roberto Firmino,Centre-Forward,30,36.0,Brazil,Liverpool FC,11.0,6.0,0.0,1.0,0.0,0.0,0.0,6.0,4.0
+144,147,147.0,Luis Alberto,Central Midfield,29,36.0,Spain,SS Lazio,16.0,2.0,0.0,4.0,2.0,0.0,0.0,4.0,8.0
+145,148,148.0,Ilkay Gündogan,Central Midfield,31,36.0,Germany,Manchester City,12.0,2.0,0.0,2.0,1.0,0.0,0.0,2.0,3.0
+146,149,149.0,Ismaël Bennacer,Defensive Midfield,23,34.2,Algeria,AC Milan,16.0,1.0,0.0,1.0,1.0,0.0,0.0,8.0,4.0
+147,150,150.0,Tammy Abraham,Centre-Forward,24,34.2,England,AS Roma,17.0,5.0,0.0,2.0,4.0,0.0,0.0,3.0,7.0
+148,151,151.0,Ben Chilwell,Left-Back,24,34.2,England,Chelsea FC,10.0,3.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+149,152,152.0,Hakim Ziyech,Attacking Midfield,28,34.2,Morocco,Chelsea FC,10.0,2.0,0.0,1.0,2.0,0.0,0.0,2.0,7.0
+150,153,153.0,Ciro Immobile,Centre-Forward,31,34.2,Italy,SS Lazio,15.0,11.0,0.0,2.0,2.0,0.0,0.0,0.0,7.0
+151,154,154.0,Jonathan David,Centre-Forward,21,31.5,Canada,LOSC Lille,18.0,9.0,0.0,0.0,0.0,0.0,0.0,3.0,9.0
+152,155,155.0,Pedro Neto,Left Winger,21,31.5,Portugal,Wolverhampton Wanderers,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+153,156,156.0,Douglas Luiz,Defensive Midfield,23,31.5,Brazil,Aston Villa,8.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,3.0
+154,157,157.0,Lucas Paquetá,Attacking Midfield,24,31.5,Brazil,Olympique Lyon,17.0,6.0,0.0,3.0,3.0,0.0,0.0,5.0,4.0
+155,158,158.0,Dejan Kulusevski,Right Winger,21,31.5,Sweden,Juventus FC,15.0,1.0,0.0,1.0,2.0,0.0,0.0,13.0,1.0
+156,159,159.0,Amine Gouiri,Centre-Forward,21,31.5,France,OGC Nice,17.0,8.0,0.0,6.0,1.0,0.0,0.0,1.0,6.0
+157,160,160.0,Aurélien Tchouaméni,Defensive Midfield,21,31.5,France,AS Monaco,20.0,2.0,0.0,0.0,5.0,0.0,0.0,1.0,4.0
+158,161,161.0,Rodrygo,Right Winger,20,31.5,Brazil,Real Madrid,14.0,2.0,0.0,1.0,2.0,0.0,0.0,9.0,5.0
+159,162,162.0,Harvey Barnes,Left Midfield,23,31.5,England,Leicester City,13.0,3.0,0.0,2.0,2.0,0.0,0.0,2.0,6.0
+160,163,163.0,Houssem Aouar,Central Midfield,23,31.5,France,Olympique Lyon,17.0,5.0,0.0,2.0,0.0,0.0,0.0,1.0,6.0
+161,164,164.0,Leon Bailey,Left Winger,24,31.5,Jamaica,Aston Villa,6.0,1.0,0.0,2.0,1.0,0.0,0.0,4.0,2.0
+162,165,165.0,Moise Kean,Centre-Forward,21,31.5,Italy,Juventus FC,11.0,2.0,0.0,0.0,1.0,0.0,1.0,7.0,3.0
+163,166,166.0,Arthur,Central Midfield,25,31.5,Brazil,Juventus FC,6.0,0.0,0.0,0.0,2.0,0.0,0.0,5.0,1.0
+164,167,167.0,Ibrahima Konaté,Centre-Back,22,31.5,France,Liverpool FC,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+165,168,168.0,Cristian Romero,Centre-Back,23,31.5,Argentina,Tottenham Hotspur,13.0,0.0,0.0,0.0,5.0,1.0,0.0,1.0,1.0
+166,169,169.0,Benjamin Pavard,Right-Back,25,31.5,France,Bayern Munich,9.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,3.0
+167,170,170.0,Nicolas Pépé,Right Winger,26,31.5,Cote d'Ivoire,Arsenal FC,9.0,1.0,0.0,3.0,0.0,0.0,0.0,2.0,0.0
+168,171,171.0,Emiliano Buendía,Right Winger,24,31.5,Argentina,Aston Villa,10.0,1.0,0.0,1.0,1.0,0.0,0.0,2.0,6.0
+169,172,172.0,Scott McTominay,Defensive Midfield,24,31.5,Scotland,Manchester United,12.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,4.0
+170,173,173.0,Marco Asensio,Right Winger,25,31.5,Spain,Real Madrid,13.0,3.0,0.0,1.0,0.0,0.0,0.0,8.0,5.0
+171,174,174.0,Mario Hermoso,Centre-Back,26,31.5,Spain,Atlético de Madrid,15.0,0.0,0.0,1.0,4.0,0.0,1.0,1.0,9.0
+172,175,175.0,Angeliño,Left-Back,24,31.5,Spain,RB Leipzig,13.0,0.0,0.0,4.0,2.0,1.0,0.0,1.0,3.0
+173,176,176.0,Robin Gosens,Left Midfield,27,31.5,Germany,Atalanta BC,8.0,2.0,0.0,1.0,2.0,0.0,0.0,1.0,4.0
+174,177,177.0,Manuel Locatelli,Defensive Midfield,23,31.5,Italy,Juventus FC,16.0,2.0,0.0,2.0,2.0,0.0,0.0,4.0,4.0
+175,178,178.0,José Gayà,Left-Back,26,31.5,Spain,Valencia CF,9.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0
+176,179,179.0,Andreas Christensen,Centre-Back,25,31.5,Denmark,Chelsea FC,13.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+177,180,180.0,Anthony Martial,Centre-Forward,25,31.5,France,Manchester United,7.0,1.0,0.0,0.0,0.0,0.0,0.0,4.0,2.0
+178,181,181.0,Domenico Berardi,Right Winger,27,31.5,Italy,US Sassuolo,10.0,5.0,0.0,3.0,1.0,0.0,0.0,0.0,4.0
+179,182,182.0,Andrea Belotti,Centre-Forward,27,31.5,Italy,Torino FC,8.0,2.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0
+180,183,183.0,Niklas Süle,Centre-Back,26,31.5,Germany,Bayern Munich,17.0,0.0,0.0,1.0,3.0,0.0,0.0,3.0,5.0
+181,184,184.0,Wissam Ben Yedder,Centre-Forward,31,31.5,France,AS Monaco,20.0,8.0,0.0,3.0,1.0,0.0,0.0,6.0,11.0
+182,185,185.0,Lucas Digne,Left-Back,28,31.5,France,Everton FC,12.0,1.0,1.0,0.0,3.0,0.0,0.0,1.0,1.0
+183,186,186.0,Emiliano Martínez,Goalkeeper,29,31.5,Argentina,Aston Villa,10.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+184,187,187.0,Antonio Rüdiger,Centre-Back,28,31.5,Germany,Chelsea FC,15.0,1.0,0.0,1.0,4.0,0.0,0.0,0.0,0.0
+185,188,188.0,Mauro Icardi,Centre-Forward,28,31.5,Argentina,Paris Saint-Germain,14.0,3.0,0.0,0.0,1.0,0.0,0.0,8.0,2.0
+186,189,189.0,Ryan Gravenberch,Central Midfield,19,29.7,Netherlands,Ajax Amsterdam,17.0,1.0,0.0,1.0,2.0,0.0,0.0,1.0,6.0
+187,190,190.0,Jordan Veretout,Central Midfield,28,29.7,France,AS Roma,16.0,4.0,0.0,3.0,5.0,0.0,0.0,1.0,8.0
+188,191,191.0,Duván Zapata,Centre-Forward,30,29.7,Colombia,Atalanta BC,14.0,8.0,0.0,5.0,2.0,0.0,0.0,2.0,6.0
+189,192,192.0,Raphinha,Right Winger,24,28.8,Brazil,Leeds United,10.0,5.0,0.0,0.0,3.0,0.0,0.0,0.0,3.0
+190,193,193.0,Callum Hudson-Odoi,Right Winger,21,28.8,England,Chelsea FC,11.0,1.0,0.0,2.0,0.0,0.0,0.0,2.0,7.0
+191,194,194.0,Davinson Sánchez,Centre-Back,25,28.8,Colombia,Tottenham Hotspur,9.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0,0.0
+192,195,195.0,Ollie Watkins,Centre-Forward,25,28.8,England,Aston Villa,9.0,2.0,0.0,0.0,2.0,0.0,0.0,1.0,0.0
+193,196,196.0,Naby Keïta,Central Midfield,26,28.8,Guinea,Liverpool FC,10.0,3.0,0.0,1.0,0.0,0.0,0.0,2.0,7.0
+194,197,197.0,Kieran Tierney,Left-Back,24,28.8,Scotland,Arsenal FC,8.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0
+195,198,198.0,Ivan Toney,Centre-Forward,25,28.8,England,Brentford FC,12.0,3.0,0.0,3.0,2.0,0.0,0.0,0.0,0.0
+196,199,199.0,Ante Rebic,Left Winger,28,28.8,Croatia,AC Milan,11.0,2.0,0.0,2.0,1.0,0.0,0.0,3.0,5.0
+197,200,200.0,James Ward-Prowse,Central Midfield,27,28.8,England,Southampton FC,11.0,2.0,0.0,2.0,2.0,0.0,1.0,1.0,2.0
+198,201,201.0,Nathan Aké,Centre-Back,26,28.8,Netherlands,Manchester City,7.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+199,202,202.0,Kurt Zouma,Centre-Back,27,28.8,France,West Ham United,9.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+200,203,203.0,Marcel Sabitzer,Central Midfield,27,28.8,Austria,Bayern Munich,13.0,0.0,0.0,0.0,1.0,0.0,0.0,11.0,2.0
+201,204,204.0,Yéremy Pino,Right Winger,19,27.0,Spain,Villarreal CF,18.0,5.0,0.0,5.0,4.0,0.0,0.0,2.0,14.0
+202,205,205.0,Bryan Gil,Left Winger,20,27.0,Spain,Tottenham Hotspur,15.0,0.0,0.0,3.0,3.0,0.0,0.0,6.0,5.0
+203,206,206.0,Bruno Guimarães,Central Midfield,24,27.0,Brazil,Olympique Lyon,16.0,0.0,0.0,5.0,2.0,0.0,0.0,1.0,7.0
+204,207,207.0,Matheus Cunha,Centre-Forward,22,27.0,Brazil,Atlético de Madrid,11.0,3.0,0.0,2.0,2.0,0.0,0.0,9.0,1.0
+205,208,208.0,Edouard Mendy,Goalkeeper,29,27.0,Senegal,Chelsea FC,15.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+206,209,209.0,Curtis Jones,Central Midfield,20,27.0,England,Liverpool FC,10.0,1.0,0.0,4.0,0.0,0.0,0.0,4.0,4.0
+207,210,210.0,Sergiño Dest,Right-Back,21,27.0,United States,FC Barcelona,13.0,0.0,0.0,3.0,1.0,0.0,0.0,1.0,6.0
+208,211,211.0,Rodrigo Bentancur,Central Midfield,24,27.0,Uruguay,Juventus FC,12.0,0.0,0.0,3.0,1.0,0.0,0.0,2.0,8.0
+209,212,212.0,Donyell Malen,Centre-Forward,22,27.0,Netherlands,Borussia Dortmund,17.0,1.0,0.0,2.0,1.0,0.0,0.0,6.0,11.0
+210,213,213.0,Jarrod Bowen,Right Winger,24,27.0,England,West Ham United,17.0,3.0,0.0,5.0,1.0,0.0,0.0,4.0,10.0
+211,214,214.0,Nikola Vlasic,Attacking Midfield,24,27.0,Croatia,West Ham United,14.0,0.0,0.0,1.0,0.0,0.0,0.0,6.0,7.0
+212,215,215.0,Manuel Akanji,Centre-Back,26,27.0,Switzerland,Borussia Dortmund,18.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,0.0
+213,216,216.0,Allan Saint-Maximin,Left Winger,24,27.0,France,Newcastle United,12.0,2.0,0.0,3.0,1.0,0.0,0.0,1.0,1.0
+214,217,217.0,Joan Jordán,Central Midfield,27,27.0,Spain,Sevilla FC,16.0,0.0,0.0,1.0,3.0,0.0,0.0,4.0,11.0
+215,218,218.0,Renato Sanches,Central Midfield,24,27.0,Portugal,LOSC Lille,8.0,0.0,0.0,1.0,2.0,0.0,0.0,2.0,4.0
+216,219,219.0,Gianluca Mancini,Centre-Back,25,27.0,Italy,AS Roma,16.0,1.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0
+217,220,220.0,Joe Gomez,Centre-Back,24,27.0,England,Liverpool FC,7.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0
+218,221,221.0,Tyrone Mings,Centre-Back,28,27.0,England,Aston Villa,10.0,0.0,0.0,1.0,4.0,0.0,0.0,1.0,0.0
+219,222,222.0,Wout Weghorst,Centre-Forward,29,27.0,Netherlands,VfL Wolfsburg,13.0,4.0,0.0,1.0,4.0,0.0,0.0,1.0,3.0
+220,223,223.0,Joaquín Correa,Second Striker,27,27.0,Argentina,Inter Milan,11.0,4.0,0.0,0.0,2.0,0.0,0.0,8.0,3.0
+221,224,224.0,Ricardo Pereira,Right-Back,28,27.0,Portugal,Leicester City,11.0,0.0,0.0,2.0,2.0,0.0,0.0,1.0,3.0
+222,225,225.0,Dele Alli,Attacking Midfield,25,27.0,England,Tottenham Hotspur,12.0,2.0,0.0,1.0,1.0,0.0,0.0,3.0,3.0
+223,226,226.0,Ruslan Malinovskyi,Attacking Midfield,28,27.0,Ukraine,Atalanta BC,16.0,2.0,0.0,1.0,3.0,0.0,0.0,4.0,12.0
+224,227,227.0,Adama Traoré,Right Winger,25,27.0,Spain,Wolverhampton Wanderers,12.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,3.0
+225,228,228.0,John McGinn,Central Midfield,27,27.0,Scotland,Aston Villa,10.0,2.0,0.0,1.0,4.0,0.0,0.0,0.0,1.0
+226,229,229.0,Lucas Ocampos,Left Winger,27,27.0,Argentina,Sevilla FC,13.0,2.0,0.0,1.0,2.0,0.0,0.0,5.0,5.0
+227,230,230.0,John Stones,Centre-Back,27,27.0,England,Manchester City,5.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0
+228,231,231.0,Adrien Rabiot,Central Midfield,26,27.0,France,Juventus FC,11.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,6.0
+229,232,232.0,Leander Dendoncker,Defensive Midfield,26,27.0,Belgium,Wolverhampton Wanderers,9.0,1.0,0.0,3.0,1.0,0.0,0.0,4.0,0.0
+230,233,233.0,Matteo Politano,Right Winger,28,27.0,Italy,SSC Napoli,16.0,2.0,0.0,4.0,1.0,0.0,0.0,6.0,10.0
+231,234,234.0,Hakan Calhanoglu,Central Midfield,27,27.0,Turkey,Inter Milan,12.0,2.0,0.0,3.0,2.0,0.0,0.0,2.0,9.0
+232,235,235.0,Jesús Corona,Right Midfield,28,27.0,Mexico,FC Porto,10.0,0.0,0.0,2.0,1.0,0.0,0.0,4.0,3.0
+233,236,236.0,Luis Muriel,Centre-Forward,30,27.0,Colombia,Atalanta BC,9.0,1.0,0.0,1.0,0.0,0.0,0.0,5.0,4.0
+234,237,237.0,Kevin Volland,Centre-Forward,29,27.0,Germany,AS Monaco,20.0,4.0,0.0,4.0,5.0,0.0,0.0,4.0,9.0
+235,238,238.0,Thomas Müller,Second Striker,32,27.0,Germany,Bayern Munich,18.0,6.0,0.0,12.0,0.0,0.0,0.0,1.0,11.0
+236,239,239.0,Georginio Wijnaldum,Central Midfield,31,27.0,Netherlands,Paris Saint-Germain,17.0,2.0,0.0,1.0,0.0,0.0,0.0,8.0,6.0
+237,240,240.0,Toni Kroos,Central Midfield,31,27.0,Germany,Real Madrid,8.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0
+238,241,241.0,Benoît Badiashile,Centre-Back,20,25.2,France,AS Monaco,22.0,0.0,0.0,0.0,6.0,0.0,0.0,2.0,2.0
+239,242,242.0,Maxence Lacroix,Centre-Back,21,25.2,France,VfL Wolfsburg,14.0,0.0,0.0,0.0,3.0,1.0,1.0,0.0,2.0
+240,243,243.0,Boubacar Kamara,Defensive Midfield,21,25.2,France,Olympique Marseille,14.0,1.0,0.0,0.0,4.0,0.0,0.0,3.0,3.0
+241,244,244.0,Emile Smith Rowe,Attacking Midfield,21,25.2,England,Arsenal FC,15.0,6.0,0.0,2.0,0.0,0.0,0.0,2.0,6.0
+242,245,245.0,Evan N'Dicka,Centre-Back,22,25.2,France,Eintracht Frankfurt,13.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0,0.0
+243,246,246.0,Sven Botman,Centre-Back,21,25.2,Netherlands,LOSC Lille,15.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0
+244,247,247.0,Boubakary Soumaré,Defensive Midfield,22,25.2,France,Leicester City,15.0,0.0,0.0,1.0,2.0,0.0,0.0,5.0,4.0
+245,248,248.0,Merih Demiral,Centre-Back,23,25.2,Turkey,Atalanta BC,12.0,1.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0
+246,249,249.0,Marcus Thuram,Left Winger,24,25.2,France,Borussia Mönchengladbach,5.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1.0
+247,250,250.0,Florian Neuhaus,Central Midfield,24,25.2,Germany,Borussia Mönchengladbach,11.0,1.0,0.0,0.0,1.0,0.0,0.0,5.0,4.0
+248,251,251.0,Aleksandr Golovin,Attacking Midfield,25,25.2,Russia,AS Monaco,16.0,3.0,0.0,3.0,2.0,0.0,1.0,7.0,8.0
+249,252,252.0,Timothy Castagne,Right-Back,25,25.2,Belgium,Leicester City,12.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0
+250,253,253.0,Patrik Schick,Centre-Forward,25,25.2,Czech Republic,Bayer 04 Leverkusen,13.0,8.0,0.0,2.0,0.0,0.0,0.0,3.0,9.0
+251,254,254.0,Nélson Semedo,Right-Back,28,25.2,Portugal,Wolverhampton Wanderers,14.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,4.0
+252,255,255.0,Raúl Jiménez,Centre-Forward,30,25.2,Mexico,Wolverhampton Wanderers,11.0,2.0,0.0,2.0,1.0,0.0,0.0,1.0,1.0
+253,256,256.0,Oleksandr Zinchenko,Left-Back,24,25.2,Ukraine,Manchester City,7.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0,0.0
+254,257,257.0,Kyle Walker,Right-Back,31,25.2,England,Manchester City,13.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,3.0
+255,258,258.0,Ismaïla Sarr,Right Winger,23,24.3,Senegal,Watford FC,11.0,4.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+256,259,259.0,Sandro Tonali,Defensive Midfield,21,24.3,Italy,AC Milan,20.0,2.0,0.0,7.0,3.0,0.0,0.0,4.0,7.0
+257,260,260.0,Denis Zakaria,Defensive Midfield,24,24.3,Switzerland,Borussia Mönchengladbach,11.0,2.0,0.0,1.0,4.0,0.0,0.0,1.0,0.0
+258,261,261.0,Xaver Schlager,Central Midfield,24,24.3,Austria,VfL Wolfsburg,4.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,3.0
+259,262,262.0,Lukas Klostermann,Right-Back,25,24.3,Germany,RB Leipzig,10.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0,1.0
+260,263,263.0,Sébastien Haller,Centre-Forward,27,24.3,Cote d'Ivoire,Ajax Amsterdam,17.0,14.0,0.0,5.0,2.0,0.0,0.0,0.0,7.0
+261,264,264.0,Matthias Ginter,Centre-Back,27,24.3,Germany,Borussia Mönchengladbach,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+262,265,265.0,Thorgan Hazard,Left Winger,28,24.3,Belgium,Borussia Dortmund,13.0,4.0,0.0,0.0,0.0,0.0,0.0,7.0,4.0
+263,266,266.0,Jérémy Doku,Right Winger,19,23.4,Belgium,Stade Rennais FC,4.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,3.0
+264,267,267.0,Gabriel Barbosa,Centre-Forward,25,23.4,Brazil,Clube de Regatas do Flamengo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+265,268,268.0,Konrad Laimer,Central Midfield,24,23.4,Austria,RB Leipzig,13.0,1.0,0.0,0.0,0.0,0.0,0.0,8.0,4.0
+266,269,269.0,Emre Can,Defensive Midfield,27,23.4,Germany,Borussia Dortmund,6.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,2.0
+267,270,270.0,Leonardo Spinazzola,Left-Back,28,23.4,Italy,AS Roma,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+268,271,271.0,Gavi,Central Midfield,17,22.5,Spain,FC Barcelona,18.0,0.0,0.0,1.0,6.0,0.0,1.0,6.0,11.0
+269,272,272.0,Ilaix Moriba,Central Midfield,18,22.5,Guinea,RB Leipzig,3.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0
+270,273,273.0,Silas Katompa Mvumpa,Right Midfield,23,22.5,DR Congo,VfB Stuttgart,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+271,274,274.0,Antony,Right Winger,21,22.5,Brazil,Ajax Amsterdam,14.0,4.0,0.0,6.0,1.0,0.0,0.0,2.0,9.0
+272,275,275.0,Roger Ibañez,Centre-Back,22,22.5,Brazil,AS Roma,18.0,3.0,0.0,0.0,2.0,0.0,0.0,2.0,0.0
+273,276,276.0,Fábio Silva,Centre-Forward,19,22.5,Portugal,Wolverhampton Wanderers,16.0,3.0,0.0,5.0,3.0,0.0,0.0,7.0,8.0
+274,277,277.0,Lisandro Martínez,Centre-Back,23,22.5,Argentina,Ajax Amsterdam,16.0,0.0,0.0,3.0,3.0,0.0,0.0,1.0,4.0
+275,278,278.0,Luis Díaz,Left Midfield,24,22.5,Colombia,FC Porto,16.0,11.0,0.0,2.0,3.0,0.0,0.0,1.0,11.0
+276,279,279.0,Ronald Araújo,Centre-Back,22,22.5,Uruguay,FC Barcelona,11.0,1.0,0.0,0.0,2.0,0.0,0.0,5.0,0.0
+277,280,280.0,Renan Lodi,Left-Back,23,22.5,Brazil,Atlético de Madrid,15.0,0.0,0.0,1.0,0.0,0.0,0.0,12.0,3.0
+278,281,281.0,Emerson Royal,Right-Back,22,22.5,Brazil,Tottenham Hotspur,15.0,0.0,0.0,0.0,1.0,0.0,0.0,5.0,1.0
+279,282,282.0,Dominik Szoboszlai,Left Winger,21,22.5,Hungary,RB Leipzig,15.0,6.0,0.0,3.0,1.0,0.0,0.0,6.0,7.0
+280,283,283.0,Charles De Ketelaere,Centre-Forward,20,22.5,Belgium,Club Brugge KV,21.0,5.0,0.0,4.0,4.0,0.0,0.0,0.0,8.0
+281,284,284.0,Gabriel,Centre-Back,23,22.5,Brazil,Arsenal FC,9.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+282,285,285.0,Pedro Gonçalves,Right Winger,23,22.5,Portugal,Sporting CP,13.0,9.0,0.0,1.0,2.0,0.0,0.0,2.0,9.0
+283,286,286.0,Nikola Milenkovic,Centre-Back,24,22.5,Serbia,ACF Fiorentina,13.0,2.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0
+284,287,287.0,Ezri Konsa,Centre-Back,24,22.5,England,Aston Villa,11.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+285,288,288.0,Yves Bissouma,Central Midfield,25,22.5,Mali,Brighton & Hove Albion,8.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0,2.0
+286,289,289.0,Maxi Gómez,Centre-Forward,25,22.5,Uruguay,Valencia CF,9.0,1.0,0.0,1.0,3.0,1.0,0.0,0.0,3.0
+287,290,290.0,Rafael Leão,Left Winger,22,22.5,Portugal,AC Milan,17.0,5.0,0.0,3.0,2.0,0.0,0.0,3.0,9.0
+288,291,291.0,Daichi Kamada,Attacking Midfield,25,22.5,Japan,Eintracht Frankfurt,15.0,2.0,0.0,1.0,0.0,0.0,0.0,4.0,4.0
+289,292,292.0,Arnaut Danjuma,Left Winger,24,22.5,Netherlands,Villarreal CF,15.0,7.0,0.0,2.0,1.0,0.0,0.0,3.0,7.0
+290,293,293.0,André Zambo Anguissa,Defensive Midfield,26,22.5,Cameroon,SSC Napoli,17.0,0.0,0.0,0.0,4.0,0.0,0.0,4.0,4.0
+291,294,294.0,Robin Le Normand,Centre-Back,25,22.5,France,Real Sociedad,16.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0
+292,295,295.0,Nordi Mukiele,Right-Back,24,22.5,France,RB Leipzig,15.0,2.0,1.0,1.0,2.0,0.0,0.0,4.0,2.0
+293,296,296.0,Ben Godfrey,Centre-Back,23,22.5,England,Everton FC,9.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0
+294,297,297.0,Noa Lang,Left Winger,22,22.5,Netherlands,Club Brugge KV,19.0,4.0,0.0,6.0,7.0,0.0,0.0,2.0,7.0
+295,298,298.0,Weston McKennie,Central Midfield,23,22.5,United States,Juventus FC,13.0,2.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0
+296,299,299.0,Ridle Baku,Right Midfield,23,22.5,Germany,VfL Wolfsburg,16.0,4.0,0.0,0.0,3.0,0.0,0.0,2.0,7.0
+297,300,300.0,Jonathan Ikoné,Right Winger,23,22.5,France,LOSC Lille,18.0,2.0,0.0,0.0,4.0,0.0,0.0,7.0,10.0
+298,301,301.0,Jonathan Bamba,Left Winger,25,22.5,France,LOSC Lille,12.0,0.0,0.0,0.0,3.0,0.0,0.0,2.0,5.0
+299,302,302.0,Saïd Benrahma,Left Winger,26,22.5,Algeria,West Ham United,16.0,6.0,0.0,3.0,0.0,0.0,0.0,3.0,8.0
+300,303,303.0,Donny van de Beek,Central Midfield,24,22.5,Netherlands,Manchester United,5.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+301,304,304.0,Sergio Reguilón,Left-Back,24,22.5,Spain,Tottenham Hotspur,13.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,3.0
+302,305,305.0,Jason Denayer,Centre-Back,26,22.5,Belgium,Olympique Lyon,14.0,2.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0
+303,306,306.0,Viktor Tsygankov,Right Winger,24,22.5,Ukraine,Dynamo Kyiv,20.0,9.0,0.0,2.0,1.0,0.0,0.0,2.0,8.0
+304,307,307.0,Davide Calabria,Right-Back,24,22.5,Italy,AC Milan,14.0,2.0,0.0,1.0,2.0,0.0,0.0,1.0,2.0
+305,308,308.0,Daniel Podence,Right Winger,26,22.5,Portugal,Wolverhampton Wanderers,10.0,2.0,0.0,1.0,0.0,0.0,0.0,7.0,3.0
+306,309,309.0,Iñaki Williams,Centre-Forward,27,22.5,Spain,Athletic Bilbao,12.0,3.0,0.0,1.0,0.0,0.0,0.0,1.0,4.0
+307,310,310.0,Jan Bednarek,Centre-Back,25,22.5,Poland,Southampton FC,10.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,0.0
+308,311,311.0,Abdou Diallo,Left-Back,25,22.5,Senegal,Paris Saint-Germain,9.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,3.0
+309,312,312.0,Thilo Kehrer,Centre-Back,25,22.5,Germany,Paris Saint-Germain,12.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0
+310,313,313.0,Gonçalo Guedes,Left Winger,24,22.5,Portugal,Valencia CF,15.0,3.0,0.0,4.0,1.0,0.0,0.0,0.0,11.0
+311,314,314.0,Nabil Fekir,Attacking Midfield,28,22.5,France,Real Betis Balompié,16.0,2.0,0.0,3.0,5.0,0.0,1.0,0.0,9.0
+312,315,315.0,Nico Elvedi,Centre-Back,25,22.5,Switzerland,Borussia Mönchengladbach,13.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0
+313,316,316.0,Mike Maignan,Goalkeeper,26,22.5,France,AC Milan,9.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+314,317,317.0,Sardar Azmoun,Centre-Forward,26,22.5,Iran,Zenit St. Petersburg,18.0,9.0,0.0,4.0,1.0,0.0,1.0,5.0,4.0
+315,318,318.0,James Tarkowski,Centre-Back,29,22.5,England,Burnley FC,12.0,1.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0
+316,319,319.0,Iñigo Martínez,Centre-Back,30,22.5,Spain,Athletic Bilbao,10.0,2.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0
+317,320,320.0,Remo Freuler,Central Midfield,29,22.5,Switzerland,Atalanta BC,15.0,1.0,0.0,0.0,2.0,0.0,0.0,1.0,3.0
+318,321,321.0,Lewis Dunk,Centre-Back,29,22.5,England,Brighton & Hove Albion,12.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+319,322,322.0,Daniel Carvajal,Right-Back,29,22.5,Spain,Real Madrid,10.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,4.0
+320,323,323.0,Jordan Pickford,Goalkeeper,27,22.5,England,Everton FC,10.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+321,324,324.0,Conor Coady,Centre-Back,28,22.5,England,Wolverhampton Wanderers,13.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+322,325,325.0,Abdoulaye Doucouré,Central Midfield,28,22.5,France,Everton FC,9.0,2.0,0.0,4.0,3.0,0.0,0.0,1.0,0.0
+323,326,326.0,Michael Keane,Centre-Back,28,22.5,England,Everton FC,13.0,1.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0
+324,327,327.0,Stefan Savic,Centre-Back,30,22.5,Montenegro,Atlético de Madrid,10.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0
+325,328,328.0,Lucas Moura,Right Winger,29,22.5,Brazil,Tottenham Hotspur,15.0,2.0,0.0,1.0,2.0,0.0,0.0,3.0,8.0
+326,329,329.0,Pablo Sarabia,Right Winger,29,22.5,Spain,Sporting CP,15.0,3.0,0.0,3.0,2.0,0.0,0.0,5.0,9.0
+327,330,330.0,Thiago,Central Midfield,30,22.5,Spain,Liverpool FC,7.0,0.0,0.0,1.0,0.0,0.0,0.0,5.0,2.0
+328,331,331.0,Pierre-Emerick Aubameyang,Centre-Forward,32,22.5,Gabon,Arsenal FC,11.0,7.0,0.0,2.0,2.0,0.0,0.0,1.0,4.0
+329,332,332.0,Eden Hazard,Left Winger,30,22.5,Belgium,Real Madrid,11.0,0.0,0.0,1.0,1.0,0.0,0.0,6.0,5.0
+330,333,333.0,Karim Benzema,Centre-Forward,33,22.5,France,Real Madrid,15.0,14.0,0.0,8.0,0.0,0.0,0.0,0.0,4.0
+331,334,334.0,Nicolás González,Left Winger,23,21.6,Argentina,ACF Fiorentina,9.0,3.0,0.0,2.0,0.0,1.0,0.0,2.0,4.0
+332,335,335.0,Amadou Haidara,Central Midfield,23,21.6,Mali,RB Leipzig,16.0,3.0,0.0,0.0,1.0,0.0,0.0,4.0,7.0
+333,336,336.0,Rafa Silva,Right Winger,28,21.6,Portugal,SL Benfica,20.0,8.0,0.0,3.0,4.0,0.0,0.0,7.0,9.0
+334,337,337.0,Otávio,Attacking Midfield,26,21.6,Portugal,FC Porto,17.0,1.0,0.0,5.0,5.0,0.0,0.0,1.0,13.0
+335,338,338.0,Victor Lindelöf,Centre-Back,27,21.6,Sweden,Manchester United,12.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,0.0
+336,339,339.0,Giovanni Di Lorenzo,Right-Back,28,21.6,Italy,SSC Napoli,16.0,1.0,0.0,1.0,3.0,0.0,0.0,0.0,0.0
+337,340,340.0,Odilon Kossounou,Centre-Back,20,20.7,Cote d'Ivoire,Bayer 04 Leverkusen,14.0,0.0,0.0,2.0,1.0,0.0,0.0,2.0,1.0
+338,341,341.0,Rayan Cherki,Attacking Midfield,18,20.7,France,Olympique Lyon,17.0,6.0,0.0,3.0,2.0,0.0,0.0,9.0,7.0
+339,342,342.0,Brahim Díaz,Attacking Midfield,22,20.7,Spain,AC Milan,11.0,4.0,0.0,2.0,3.0,0.0,0.0,1.0,9.0
+340,343,343.0,Mario Pasalic,Central Midfield,26,20.7,Croatia,Atalanta BC,16.0,3.0,0.0,5.0,1.0,0.0,0.0,5.0,9.0
+341,344,344.0,Marten de Roon,Defensive Midfield,30,20.7,Netherlands,Atalanta BC,12.0,1.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0
+342,345,345.0,Andrej Kramaric,Second Striker,30,20.7,Croatia,TSG 1899 Hoffenheim,13.0,4.0,0.0,6.0,2.0,0.0,0.0,0.0,2.0
+343,346,346.0,Gabriel Martinelli,Left Winger,20,19.8,Brazil,Arsenal FC,9.0,1.0,0.0,1.0,0.0,0.0,0.0,5.0,3.0
+344,347,347.0,Dwight McNeil,Left Winger,21,19.8,England,Burnley FC,13.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,3.0
+345,348,348.0,Max Aarons,Right-Back,21,19.8,England,Norwich City,15.0,0.0,1.0,0.0,5.0,0.0,0.0,1.0,1.0
+346,349,349.0,David Neres,Right Winger,24,19.8,Brazil,Ajax Amsterdam,15.0,3.0,0.0,1.0,0.0,0.0,0.0,13.0,1.0
+347,350,350.0,Mattéo Guendouzi,Central Midfield,22,19.8,France,Olympique Marseille,17.0,3.0,0.0,3.0,2.0,0.0,0.0,1.0,5.0
+348,351,351.0,Cody Gakpo,Left Winger,22,19.8,Netherlands,PSV Eindhoven,19.0,7.0,0.0,8.0,2.0,0.0,0.0,2.0,11.0
+349,352,352.0,Matty Cash,Right-Back,24,19.8,Poland,Aston Villa,12.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,3.0
+350,353,353.0,Francisco Trincão,Right Winger,21,19.8,Portugal,Wolverhampton Wanderers,10.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,7.0
+351,354,354.0,Marash Kumbulla,Centre-Back,21,19.8,Albania,AS Roma,6.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0
+352,355,355.0,Sasa Kalajdzic,Centre-Forward,24,19.8,Austria,VfB Stuttgart,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+353,356,356.0,Patson Daka,Centre-Forward,23,19.8,Zambia,Leicester City,11.0,5.0,0.0,1.0,0.0,0.0,0.0,6.0,3.0
+354,357,357.0,Giovani Lo Celso,Central Midfield,25,19.8,Argentina,Tottenham Hotspur,14.0,1.0,0.0,1.0,0.0,0.0,0.0,6.0,4.0
+355,358,358.0,Guido Rodríguez,Defensive Midfield,27,19.8,Argentina,Real Betis Balompié,15.0,0.0,0.0,2.0,2.0,1.0,0.0,4.0,1.0
+356,359,359.0,Joe Willock,Central Midfield,22,19.8,England,Newcastle United,10.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,6.0
+357,360,360.0,Todd Cantwell,Left Midfield,23,19.8,England,Norwich City,7.0,1.0,0.0,0.0,2.0,0.0,0.0,2.0,1.0
+358,361,361.0,Christoph Baumgartner,Attacking Midfield,22,19.8,Austria,TSG 1899 Hoffenheim,10.0,3.0,0.0,1.0,2.0,0.0,0.0,2.0,7.0
+359,362,362.0,Malcom,Right Winger,24,19.8,Brazil,Zenit St. Petersburg,15.0,3.0,0.0,5.0,1.0,0.0,0.0,3.0,7.0
+360,363,363.0,Orel Mangala,Defensive Midfield,23,19.8,Belgium,VfB Stuttgart,8.0,1.0,0.0,0.0,1.0,0.0,0.0,2.0,4.0
+361,364,364.0,Ramy Bensebaini,Left-Back,26,19.8,Algeria,Borussia Mönchengladbach,6.0,2.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0
+362,365,365.0,Steven Bergwijn,Left Winger,24,19.8,Netherlands,Tottenham Hotspur,9.0,0.0,0.0,1.0,1.0,0.0,0.0,3.0,5.0
+363,366,366.0,Kasper Dolberg,Centre-Forward,24,19.8,Denmark,OGC Nice,8.0,3.0,0.0,0.0,0.0,0.0,0.0,3.0,4.0
+364,367,367.0,Paul Onuachu,Centre-Forward,27,19.8,Nigeria,KRC Genk,20.0,12.0,0.0,0.0,2.0,0.0,0.0,2.0,11.0
+365,368,368.0,Joachim Andersen,Centre-Back,25,19.8,Denmark,Crystal Palace,12.0,0.0,0.0,0.0,3.0,0.0,0.0,1.0,0.0
+366,369,369.0,Dean Henderson,Goalkeeper,24,19.8,England,Manchester United,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+367,370,370.0,Alex Iwobi,Left Winger,25,19.8,Nigeria,Everton FC,11.0,2.0,0.0,1.0,0.0,0.0,0.0,4.0,5.0
+368,371,371.0,Jonathan Tah,Centre-Back,25,19.8,Germany,Bayer 04 Leverkusen,16.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0
+369,372,372.0,Alejandro Grimaldo,Left-Back,26,19.8,Spain,SL Benfica,19.0,2.0,0.0,3.0,1.0,0.0,0.0,2.0,7.0
+370,373,373.0,Fred,Central Midfield,28,19.8,Brazil,Manchester United,12.0,1.0,1.0,0.0,4.0,0.0,0.0,1.0,6.0
+371,374,374.0,Patrick Bamford,Centre-Forward,28,19.8,England,Leeds United,6.0,1.0,0.0,3.0,1.0,0.0,0.0,1.0,1.0
+372,375,375.0,Eric Dier,Centre-Back,27,19.8,England,Tottenham Hotspur,13.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+373,376,376.0,Leandro Paredes,Defensive Midfield,27,19.8,Argentina,Paris Saint-Germain,3.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,1.0
+374,377,377.0,Berat Djimsiti,Centre-Back,28,19.8,Albania,Atalanta BC,10.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+375,378,378.0,Jesse Lingard,Attacking Midfield,28,19.8,England,Manchester United,8.0,2.0,0.0,1.0,0.0,0.0,0.0,7.0,1.0
+376,379,379.0,Danny Ings,Centre-Forward,29,19.8,England,Aston Villa,9.0,3.0,0.0,2.0,1.0,0.0,0.0,0.0,5.0
+377,380,380.0,Allan,Central Midfield,30,19.8,Brazil,Everton FC,11.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,2.0
+378,381,381.0,Callum Wilson,Centre-Forward,29,19.8,England,Newcastle United,7.0,4.0,0.0,0.0,3.0,0.0,0.0,0.0,3.0
+379,382,382.0,Granit Xhaka,Defensive Midfield,29,19.8,Switzerland,Arsenal FC,5.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0
+380,383,383.0,Alexandre Lacazette,Centre-Forward,30,19.8,France,Arsenal FC,9.0,3.0,0.0,1.0,0.0,0.0,0.0,5.0,3.0
+381,384,384.0,João Palhinha,Defensive Midfield,26,18.9,Portugal,Sporting CP,18.0,2.0,0.0,0.0,5.0,0.0,0.0,2.0,5.0
+382,385,385.0,Yussuf Poulsen,Centre-Forward,27,18.9,Denmark,RB Leipzig,15.0,4.0,0.0,3.0,2.0,0.0,0.0,8.0,5.0
+383,386,386.0,Thiago Almada,Attacking Midfield,20,18.0,Argentina,Club Atlético Vélez Sarsfield,16.0,4.0,0.0,4.0,0.0,0.0,0.0,1.0,11.0
+384,387,387.0,Julián Álvarez,Centre-Forward,21,18.0,Argentina,Club Atlético River Plate,16.0,15.0,0.0,6.0,1.0,0.0,0.0,3.0,4.0
+385,388,388.0,Sofiane Diop,Attacking Midfield,21,18.0,France,AS Monaco,24.0,8.0,0.0,6.0,4.0,0.0,0.0,9.0,10.0
+386,389,389.0,Pape Sarr,Defensive Midfield,19,18.0,Senegal,FC Metz,13.0,0.0,0.0,1.0,2.0,0.0,0.0,3.0,4.0
+387,390,390.0,Pedro Porro,Right-Back,22,18.0,Spain,Sporting CP,15.0,2.0,0.0,2.0,5.0,0.0,0.0,5.0,6.0
+388,391,391.0,Darwin Núñez,Centre-Forward,22,18.0,Uruguay,SL Benfica,13.0,8.0,0.0,2.0,2.0,0.0,0.0,3.0,8.0
+389,392,392.0,Illan Meslier,Goalkeeper,21,18.0,France,Leeds United,19.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+390,393,393.0,Mikkel Damsgaard,Left Winger,21,18.0,Denmark,UC Sampdoria,8.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,4.0
+391,394,394.0,Karim Adeyemi,Centre-Forward,19,18.0,Germany,Red Bull Salzburg,22.0,15.0,0.0,2.0,3.0,0.0,0.0,2.0,20.0
+392,395,395.0,Enock Mwepu,Central Midfield,23,18.0,Zambia,Brighton & Hove Albion,8.0,2.0,0.0,2.0,1.0,0.0,0.0,4.0,3.0
+393,396,396.0,Musa Barrow,Centre-Forward,23,18.0,The Gambia,Bologna FC 1909,12.0,4.0,0.0,4.0,0.0,0.0,0.0,2.0,8.0
+394,397,397.0,Eberechi Eze,Attacking Midfield,23,18.0,England,Crystal Palace,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0
+395,398,398.0,Eric García,Centre-Back,20,18.0,Spain,FC Barcelona,13.0,0.0,0.0,0.0,3.0,1.0,1.0,1.0,3.0
+396,399,399.0,Aaron Ramsdale,Goalkeeper,23,18.0,England,Arsenal FC,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+397,400,400.0,Martín Zubimendi,Defensive Midfield,22,18.0,Spain,Real Sociedad,17.0,0.0,0.0,1.0,3.0,0.0,0.0,3.0,2.0
+398,401,401.0,Samuel Chukwueze,Right Winger,22,18.0,Nigeria,Villarreal CF,7.0,1.0,0.0,0.0,1.0,0.0,0.0,7.0,0.0
+399,402,402.0,Dodô,Right-Back,23,18.0,Brazil,Shakhtar Donetsk,20.0,0.0,0.0,3.0,1.0,0.0,0.0,1.0,1.0
+400,403,403.0,Manor Solomon,Left Winger,22,18.0,Israel,Shakhtar Donetsk,20.0,3.0,0.0,2.0,1.0,0.0,0.0,6.0,11.0
+401,404,404.0,Marc Guehi,Centre-Back,21,18.0,England,Crystal Palace,17.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+402,405,405.0,Hamed Junior Traorè,Attacking Midfield,21,18.0,Cote d'Ivoire,US Sassuolo,11.0,1.0,0.0,2.0,1.0,0.0,0.0,7.0,4.0
+403,406,406.0,Yusuf Yazici,Attacking Midfield,24,18.0,Turkey,LOSC Lille,15.0,1.0,0.0,1.0,3.0,0.0,0.0,11.0,4.0
+404,407,407.0,Tetê,Right Winger,21,18.0,Brazil,Shakhtar Donetsk,22.0,7.0,0.0,2.0,4.0,0.0,0.0,7.0,11.0
+405,408,408.0,Pablo Fornals,Attacking Midfield,25,18.0,Spain,West Ham United,17.0,4.0,0.0,2.0,3.0,0.0,0.0,5.0,4.0
+406,409,409.0,Alfonso Pedraza,Left-Back,25,18.0,Spain,Villarreal CF,10.0,0.0,0.0,2.0,2.0,0.0,0.0,2.0,7.0
+407,410,410.0,Igor Zubeldia,Centre-Back,24,18.0,Spain,Real Sociedad,11.0,0.0,0.0,2.0,2.0,0.0,0.0,6.0,0.0
+408,411,411.0,Mason Holgate,Centre-Back,25,18.0,England,Everton FC,6.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0
+409,412,412.0,Ché Adams,Centre-Forward,25,18.0,Scotland,Southampton FC,10.0,2.0,0.0,1.0,0.0,0.0,0.0,2.0,4.0
+410,413,413.0,Gerson,Central Midfield,24,18.0,Brazil,Olympique Marseille,14.0,1.0,0.0,2.0,0.0,0.0,0.0,4.0,8.0
+411,414,414.0,Tyler Adams,Defensive Midfield,22,18.0,United States,RB Leipzig,13.0,0.0,0.0,0.0,5.0,0.0,0.0,3.0,4.0
+412,415,415.0,Matteo Pessina,Attacking Midfield,24,18.0,Italy,Atalanta BC,9.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,6.0
+413,416,416.0,Takehiro Tomiyasu,Right-Back,23,18.0,Japan,Arsenal FC,11.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,2.0
+414,417,417.0,Jeff Reine-Adélaïde,Attacking Midfield,23,18.0,France,Olympique Lyon,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+415,418,418.0,Dani Ceballos,Central Midfield,25,18.0,Spain,Real Madrid,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+416,419,419.0,Nahitan Nández,Right Midfield,25,18.0,Uruguay,Cagliari Calcio,11.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,1.0
+417,420,420.0,Gaetano Castrovilli,Central Midfield,24,18.0,Italy,ACF Fiorentina,9.0,0.0,0.0,1.0,2.0,0.0,0.0,4.0,5.0
+418,421,421.0,Kelechi Iheanacho,Centre-Forward,25,18.0,Nigeria,Leicester City,16.0,3.0,0.0,5.0,1.0,0.0,0.0,8.0,4.0
+419,422,422.0,Mauro Arambarri,Central Midfield,26,18.0,Uruguay,Getafe CF,10.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,2.0
+420,423,423.0,Yerry Mina,Centre-Back,27,18.0,Colombia,Everton FC,6.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0
+421,424,424.0,Marc Cucurella,Left Midfield,23,18.0,Spain,Brighton & Hove Albion,11.0,0.0,0.0,1.0,2.0,0.0,0.0,3.0,2.0
+422,425,425.0,Unai Simón,Goalkeeper,24,18.0,Spain,Athletic Bilbao,11.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+423,426,426.0,Luka Jovic,Centre-Forward,23,18.0,Serbia,Real Madrid,9.0,2.0,0.0,1.0,1.0,0.0,0.0,7.0,1.0
+424,427,427.0,Alex Telles,Left-Back,28,18.0,Brazil,Manchester United,3.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0
+425,428,428.0,Yeray Álvarez,Centre-Back,26,18.0,Spain,Athletic Bilbao,3.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0
+426,429,429.0,Zeki Celik,Right-Back,24,18.0,Turkey,LOSC Lille,14.0,0.0,0.0,0.0,4.0,0.0,0.0,1.0,1.0
+427,430,430.0,Harry Winks,Defensive Midfield,25,18.0,England,Tottenham Hotspur,7.0,0.0,0.0,1.0,1.0,0.0,0.0,2.0,1.0
+428,431,431.0,Diego Llorente,Centre-Back,28,18.0,Spain,Leeds United,9.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,4.0
+429,432,432.0,Juan Musso,Goalkeeper,27,18.0,Argentina,Atalanta BC,15.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+430,433,433.0,Moussa Dembélé,Centre-Forward,25,18.0,France,Olympique Lyon,6.0,4.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+431,434,434.0,André Gomes,Central Midfield,28,18.0,Portugal,Everton FC,5.0,0.0,0.0,1.0,1.0,0.0,0.0,4.0,1.0
+432,435,435.0,Neal Maupay,Centre-Forward,25,18.0,France,Brighton & Hove Albion,11.0,4.0,0.0,0.0,3.0,0.0,0.0,2.0,2.0
+433,436,436.0,Jérémie Boga,Left Winger,24,18.0,Cote d'Ivoire,US Sassuolo,8.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0,5.0
+434,437,437.0,Álex Remiro,Goalkeeper,26,18.0,Spain,Real Sociedad,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+435,438,438.0,Bryan Cristante,Central Midfield,26,18.0,Italy,AS Roma,18.0,2.0,0.0,1.0,4.0,0.0,0.0,3.0,0.0
+436,439,439.0,Alessio Romagnoli,Centre-Back,26,18.0,Italy,AC Milan,11.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0
+437,440,440.0,Julian Weigl,Defensive Midfield,26,18.0,Germany,SL Benfica,18.0,2.0,0.0,4.0,4.0,0.0,0.0,4.0,3.0
+438,441,441.0,Arkadiusz Milik,Centre-Forward,27,18.0,Poland,Olympique Marseille,9.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,3.0
+439,442,442.0,Héctor Bellerín,Right-Back,26,18.0,Spain,Real Betis Balompié,8.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+440,443,443.0,Julian Brandt,Attacking Midfield,25,18.0,Germany,Borussia Dortmund,13.0,2.0,0.0,3.0,0.0,0.0,0.0,3.0,7.0
+441,444,444.0,Tiemoué Bakayoko,Defensive Midfield,27,18.0,France,AC Milan,6.0,0.0,0.0,0.0,2.0,0.0,0.0,6.0,1.0
+442,445,445.0,Filip Kostic,Left Midfield,29,18.0,Serbia,Eintracht Frankfurt,13.0,2.0,0.0,5.0,1.0,0.0,0.0,1.0,2.0
+443,446,446.0,Danilo,Right-Back,30,18.0,Brazil,Juventus FC,13.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,1.0
+444,447,447.0,Bertrand Traoré,Right Winger,26,18.0,Burkina Faso,Aston Villa,5.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1.0
+445,448,448.0,Erik Lamela,Right Winger,29,18.0,Argentina,Sevilla FC,16.0,4.0,0.0,2.0,5.0,0.0,0.0,11.0,3.0
+446,449,449.0,Emil Forsberg,Left Winger,30,18.0,Sweden,RB Leipzig,17.0,4.0,0.0,1.0,0.0,0.0,0.0,6.0,7.0
+447,450,450.0,Portu,Right Winger,29,18.0,Spain,Real Sociedad,16.0,0.0,0.0,1.0,2.0,0.0,0.0,6.0,9.0
+448,451,451.0,Kieran Trippier,Right-Back,31,18.0,England,Atlético de Madrid,15.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,6.0
+449,452,452.0,James Rodríguez,Attacking Midfield,30,18.0,Colombia,Al-Rayyan SC,3.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+450,453,453.0,Julian Draxler,Left Winger,28,18.0,Germany,Paris Saint-Germain,14.0,2.0,0.0,2.0,1.0,0.0,0.0,8.0,5.0
+451,454,454.0,Philippe Coutinho,Attacking Midfield,29,18.0,Brazil,FC Barcelona,11.0,1.0,0.0,0.0,1.0,0.0,0.0,7.0,4.0
+452,455,455.0,Alex Sandro,Left-Back,30,18.0,Brazil,Juventus FC,15.0,1.0,0.0,1.0,1.0,0.0,0.0,3.0,3.0
+453,456,456.0,Sergio Canales,Attacking Midfield,30,18.0,Spain,Real Betis Balompié,15.0,1.0,0.0,3.0,1.0,0.0,0.0,3.0,7.0
+454,457,457.0,Jordan Henderson,Central Midfield,31,18.0,England,Liverpool FC,15.0,2.0,0.0,2.0,1.0,0.0,0.0,2.0,4.0
+455,458,458.0,Ángel Di María,Right Winger,33,18.0,Argentina,Paris Saint-Germain,9.0,2.0,0.0,3.0,1.0,0.0,0.0,2.0,6.0
+456,459,459.0,Josko Gvardiol,Centre-Back,19,17.1,Croatia,RB Leipzig,15.0,0.0,0.0,2.0,2.0,0.0,0.0,5.0,3.0
+457,460,460.0,Joakim Maehle,Right-Back,24,17.1,Denmark,Atalanta BC,14.0,0.0,0.0,0.0,2.0,0.0,0.0,3.0,3.0
+458,461,461.0,Maximilian Arnold,Central Midfield,27,17.1,Germany,VfL Wolfsburg,16.0,1.0,0.0,2.0,2.0,0.0,0.0,1.0,0.0
+459,462,462.0,Mohamed Simakan,Centre-Back,21,16.2,France,RB Leipzig,16.0,0.0,0.0,0.0,3.0,0.0,0.0,2.0,5.0
+460,463,463.0,Rayan Aït Nouri,Left-Back,20,16.2,France,Wolverhampton Wanderers,6.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,3.0
+461,464,464.0,Amad Diallo,Right Winger,19,16.2,Cote d'Ivoire,Manchester United,2.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+462,465,465.0,Tariq Lamptey,Right-Back,21,16.2,England,Brighton & Hove Albion,5.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,2.0
+463,466,466.0,Noni Madueke,Right Winger,19,16.2,England,PSV Eindhoven,17.0,6.0,0.0,1.0,0.0,0.0,0.0,2.0,15.0
+464,467,467.0,Khvicha Kvaratskhelia,Left Winger,20,16.2,Georgia,Rubin Kazan,15.0,1.0,0.0,2.0,4.0,0.0,0.0,3.0,7.0
+465,468,468.0,Wendel,Central Midfield,24,16.2,Brazil,Zenit St. Petersburg,20.0,4.0,0.0,2.0,3.0,0.0,0.0,0.0,13.0
+466,469,469.0,William Saliba,Centre-Back,20,16.2,France,Olympique Marseille,20.0,0.0,0.0,0.0,3.0,0.0,0.0,0.0,1.0
+467,470,470.0,Marcos Senesi,Centre-Back,24,16.2,Argentina,Feyenoord Rotterdam,18.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,5.0
+468,471,471.0,Youssoufa Moukoko,Centre-Forward,16,16.2,Germany,Borussia Dortmund,11.0,3.0,0.0,1.0,2.0,0.0,0.0,7.0,3.0
+469,472,472.0,Luiz Felipe,Centre-Back,24,16.2,Brazil,SS Lazio,13.0,0.0,0.0,0.0,4.0,0.0,1.0,0.0,2.0
+470,473,473.0,Nicolás De La Cruz,Central Midfield,24,16.2,Uruguay,Club Atlético River Plate,11.0,4.0,0.0,1.0,1.0,0.0,0.0,2.0,3.0
+471,474,474.0,Ryan Sessegnon,Left Midfield,21,16.2,England,Tottenham Hotspur,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0
+472,475,475.0,Axel Disasi,Centre-Back,23,16.2,France,AS Monaco,16.0,1.0,0.0,0.0,3.0,0.0,0.0,3.0,4.0
+473,476,476.0,Alexis Saelemaekers,Right Winger,22,16.2,Belgium,AC Milan,16.0,0.0,0.0,2.0,2.0,0.0,0.0,4.0,7.0
+474,477,477.0,Yangel Herrera,Central Midfield,23,16.2,Venezuela,RCD Espanyol Barcelona,4.0,0.0,0.0,0.0,1.0,0.0,0.0,3.0,1.0
+475,478,478.0,Cengiz Ünder,Right Winger,24,16.2,Turkey,Olympique Marseille,15.0,5.0,0.0,0.0,0.0,1.0,0.0,1.0,5.0
+476,479,479.0,Kyle Walker-Peters,Right-Back,24,16.2,England,Southampton FC,9.0,1.0,0.0,1.0,2.0,0.0,0.0,1.0,1.0
+477,480,480.0,Noussair Mazraoui,Right-Back,24,16.2,Morocco,Ajax Amsterdam,16.0,4.0,0.0,3.0,1.0,0.0,0.0,0.0,5.0
+478,481,481.0,Umar Sadiq,Centre-Forward,24,16.2,Nigeria,UD Almería,15.0,7.0,0.0,6.0,5.0,0.0,0.0,1.0,7.0
+479,482,482.0,Sander Berge,Defensive Midfield,23,16.2,Norway,Sheffield United,6.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+480,483,483.0,Manuel Lazzari,Right Midfield,27,16.2,Italy,SS Lazio,13.0,1.0,0.0,0.0,2.0,0.0,0.0,5.0,4.0
+481,484,484.0,Éverton,Left Winger,25,16.2,Brazil,SL Benfica,20.0,3.0,1.0,4.0,3.0,0.0,0.0,10.0,6.0
+482,485,485.0,Daniel James,Left Winger,24,16.2,Wales,Leeds United,12.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,6.0
+483,486,486.0,Lucas Torreira,Defensive Midfield,25,16.2,Uruguay,ACF Fiorentina,9.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,6.0
+484,487,487.0,Tom Davies,Central Midfield,23,16.2,England,Everton FC,7.0,1.0,0.0,1.0,0.0,0.0,0.0,4.0,1.0
+485,488,488.0,Renato Tapia,Defensive Midfield,26,16.2,Peru,Celta de Vigo,11.0,0.0,0.0,0.0,5.0,0.0,0.0,1.0,7.0
+486,489,489.0,David Raya,Goalkeeper,26,16.2,Spain,Brentford FC,9.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+487,490,490.0,Gregor Kobel,Goalkeeper,23,16.2,Switzerland,Borussia Dortmund,18.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+488,491,491.0,Wilmar Barrios,Defensive Midfield,28,16.2,Colombia,Zenit St. Petersburg,16.0,0.0,0.0,1.0,2.0,0.0,0.0,1.0,4.0
+489,492,492.0,Gelson Martins,Right Winger,26,16.2,Portugal,AS Monaco,18.0,3.0,0.0,1.0,0.0,0.0,0.0,2.0,16.0
+490,493,493.0,Rob Holding,Centre-Back,26,16.2,England,Arsenal FC,5.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0
+491,494,494.0,Adam Armstrong,Centre-Forward,24,16.2,England,Southampton FC,11.0,2.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0
+492,495,495.0,Giorgian de Arrascaeta,Attacking Midfield,27,16.2,Uruguay,Clube de Regatas do Flamengo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+493,496,496.0,Ayoze Pérez,Second Striker,28,16.2,Spain,Leicester City,8.0,1.0,0.0,3.0,0.0,0.0,1.0,2.0,5.0
+494,497,497.0,Alex Meret,Goalkeeper,24,16.2,Italy,SSC Napoli,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+495,498,498.0,Duje Caleta-Car,Centre-Back,25,16.2,Croatia,Olympique Marseille,8.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,2.0
+496,499,499.0,Aritz Elustondo,Centre-Back,27,16.2,Spain,Real Sociedad,15.0,3.0,0.0,1.0,4.0,0.0,0.0,1.0,1.0
